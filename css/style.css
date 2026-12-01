@@ -236,3 +236,8 @@ figcaption{font-size:13px;color:var(--muted)}
 .conf{background:var(--paper);border-radius:var(--r-l);padding:clamp(22px,3vw,32px);display:grid;gap:10px;border:1.5px dashed var(--line)}
 .conf b{font-size:16px}
 .conf p{color:var(--muted);font-size:16px}
+.cascade li{position:relative}
+.cascade li:not(:last-child)::after{content:"";position:absolute;left:31px;bottom:-12px;width:2px;height:14px;background:var(--line)}
+.cascade li.me{background:var(--screen);color:#fff}
+.cascade li.me span{color:var(--screen-muted)}
+.cascade li.me::before{background:var(--signal)}
