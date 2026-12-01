@@ -537,3 +537,15 @@ a.card:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-und
 .sc-proj.w-oka .sc-panel{background:#FFD23F}
 .sc-proj.w-moona .sc-panel{background:#1C1A3A}
 .sc-proj.w-eae .sc-panel{background:#5E3B24}
+
+/* ---------- v7: spotlight headline, strip above contact, dimmed showcase ---------- */
+@property --r{syntax:'<length>';inherits:true;initial-value:0px}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .spot .w{color:transparent;background-image:radial-gradient(circle var(--r) at var(--x,-999px) var(--y,-999px),#FF6A2B 0%,#FF8A3D 35%,rgba(255,106,43,0) 100%),linear-gradient(var(--ink),var(--ink));-webkit-background-clip:text;background-clip:text;transition:--r .35s ease}
+  .spot.lit{--r:180px}
+}
+.strip-band .strip{margin-top:0;margin-bottom:clamp(32px,4vw,48px)}
+@media (min-width:901px){
+  .sc-proj{opacity:.28;transition:opacity .6s ease}
+  .sc-proj.active{opacity:1}
+}

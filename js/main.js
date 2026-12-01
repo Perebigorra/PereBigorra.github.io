@@ -57,6 +57,7 @@
     }), { threshold: 0.15 });
     reveals.forEach(r => revealObserver.observe(r));
     let cur = 0;
+    if (panels[0]) panels[0].classList.add('active');
     const setActive = i => {
       if (i === cur || !items[i]) return;
       const fwd = i > cur;
@@ -65,6 +66,7 @@
       items[i].classList.remove('up');
       if (!fwd) { items[i].classList.add('up'); void items[i].offsetWidth; items[i].classList.remove('up'); }
       items[i].classList.add('on');
+      panels.forEach((p, k) => p.classList.toggle('active', k === i));
       cur = i;
     };
     const stageObserver = new IntersectionObserver(es => es.forEach(e => {
@@ -73,5 +75,28 @@
     panels.forEach(p => stageObserver.observe(p));
   } else {
     reveals.forEach(r => r.classList.add('in'));
+  }
+}
+
+{
+  // orange spotlight inside the headline letters, following the pointer
+  const h = document.querySelector('.spot');
+  if (h && window.matchMedia('(hover: hover)').matches) {
+    const words = [...h.querySelectorAll('.w')];
+    let raf = 0, px = 0, py = 0;
+    const paint = () => {
+      raf = 0;
+      words.forEach(w => {
+        const r = w.getBoundingClientRect();
+        w.style.setProperty('--x', (px - r.left) + 'px');
+        w.style.setProperty('--y', (py - r.top) + 'px');
+      });
+    };
+    h.addEventListener('pointermove', e => {
+      px = e.clientX; py = e.clientY;
+      h.classList.add('lit');
+      if (!raf) raf = requestAnimationFrame(paint);
+    });
+    h.addEventListener('pointerleave', () => h.classList.remove('lit'));
   }
 }
