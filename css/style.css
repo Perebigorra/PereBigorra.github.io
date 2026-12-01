@@ -97,7 +97,7 @@ p{margin:0}
 .w-oka .go{background:#151515;color:#FFD23F}
 .w-oka .glow{background:radial-gradient(closest-side,#FF5FA2,transparent);opacity:.45}
 .w-moona{--wb:#1C1A3A;--wi:#F1EEFF;--wm:#A9A3D6;--wa:#C3B6FF}
-.w-eae{--wb:#5E3B24;--wi:#F7EDE2;--wm:#D9BFA6;--wa:#F2C48D}
+.w-eae{--wb:#EB2637;--wi:#FFFFFF;--wm:#FFD9DC;--wa:#FFFFFF}
 @media (max-width:860px){.world{grid-template-columns:minmax(0,1fr)}.world .media{order:-1;aspect-ratio:16/10}}
 
 /* other projects */
@@ -320,7 +320,7 @@ img.shot{width:100%;height:auto;border-radius:12px;background:#111}
 /* ---------- case pages: colour worlds for heroes ---------- */
 .case-hero.w-oka{--wb:#FFD23F;--wi:#151515;--wm:#4a3f12;--wa:#FF5FA2}
 .case-hero.w-moona{--wb:#1C1A3A;--wi:#F1EEFF;--wm:#A9A3D6;--wa:#8B7BFF}
-.case-hero.w-eae{--wb:#5E3B24;--wi:#F7EDE2;--wm:#D9BFA6;--wa:#F2C48D}
+.case-hero.w-eae{--wb:#EB2637;--wi:#FFFFFF;--wm:#FFD9DC;--wa:#FFFFFF}
 .case-hero.w-oka .back{border-color:rgba(0,0,0,.25)}
 .case-hero.w-oka .metaline{border-top-color:rgba(0,0,0,.15)}
 .case-hero .tag-fict{display:inline-block;margin-top:18px;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--wa);color:var(--wb)}
@@ -402,14 +402,14 @@ img.shot{width:100%;height:auto;border-radius:12px;background:#111}
 .score .row b{font-size:16px}
 .score .row small{display:block;font-size:13px;color:var(--muted);font-weight:400}
 .score .row i{display:block;height:12px;border-radius:6px;background:var(--line);position:relative;overflow:hidden}
-.score .row i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--v);background:#A0785A;border-radius:6px}
-.score .row.pick i::after{background:var(--ink)}
+.score .row i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--v);background:#F19AA2;border-radius:6px}
+.score .row.pick i::after{background:#EB2637}
 .score .row strong{text-align:right;font-size:22px;font-variant-numeric:tabular-nums}
 @media (max-width:600px){.score .row{grid-template-columns:minmax(0,1fr) 48px}.score .row i{grid-column:1/-1;grid-row:2}}
 .cf{background:var(--paper);border-radius:var(--r-l);padding:clamp(22px,3vw,36px);display:grid;gap:18px}
 .cf .cols{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;align-items:end;height:220px}
 .cf .col{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;text-align:center;height:100%}
-.cf .col i{display:block;background:#7A5235;border-radius:8px 8px 3px 3px;height:var(--h)}
+.cf .col i{display:block;background:#EB2637;border-radius:8px 8px 3px 3px;height:var(--h)}
 .cf .col b{font-size:12px;font-variant-numeric:tabular-nums}
 .cf .col span{font-size:12px;color:var(--muted)}
 .cf .eq{display:flex;flex-wrap:wrap;gap:10px 28px;border-top:1px solid var(--line);padding-top:16px}
@@ -536,7 +536,7 @@ a.card:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-und
 .sc-proj.w-cupra .sc-panel{background:#15171B}
 .sc-proj.w-oka .sc-panel{background:#FFD23F}
 .sc-proj.w-moona .sc-panel{background:#1C1A3A}
-.sc-proj.w-eae .sc-panel{background:#5E3B24}
+.sc-proj.w-eae .sc-panel{background:#EB2637}
 
 /* ---------- v7: spotlight headline, strip above contact, dimmed showcase ---------- */
 @property --r{syntax:'<length>';inherits:true;initial-value:0px}
@@ -567,7 +567,7 @@ a.card:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-und
 .p-cupra{--signal:#C46A2E}
 .p-oka{--signal:#B07800}
 .p-moona{--signal:#6B5BFF}
-.p-eae{--signal:#8A5A35}
+.p-eae{--signal:#D11A2A}
 /* permanent back button */
 .back-fixed{position:fixed;z-index:21;top:14px;left:16px;display:inline-flex;align-items:center;min-height:52px;padding:0 18px;border-radius:999px;background:color-mix(in srgb,#fff 82%,transparent);backdrop-filter:blur(14px);border:1px solid rgba(0,0,0,.06);box-shadow:0 8px 30px -12px rgba(20,20,30,.25);font-weight:700;font-size:15px;text-decoration:none;color:var(--ink)}
 .back-fixed:hover{background:#fff}
@@ -615,3 +615,6 @@ a.card:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-und
 .lb .lb-cap{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);color:#ddd;font-size:14px;max-width:80%;text-align:center}
 .esdi-item{align-content:start}
 .recog div{align-content:start}
+
+.case-hero.w-eae .back,.case-hero.w-eae .metaline{border-color:rgba(255,255,255,.3)}
+.case-hero.w-eae .tag-fict{background:#fff;color:#EB2637}
