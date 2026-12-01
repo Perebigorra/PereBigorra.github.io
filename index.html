@@ -12,188 +12,179 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#work">Skip to work</a>
 
-<header class="nav" id="top">
-  <div class="wrap">
-    <a class="brand" href="index.html">Pere Bigorra</a>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-    <a class="btn ghost" href="cv/PereBigorra_CV.pdf">Download CV</a>
-  </div>
+<header class="nav">
+  <nav class="nav-in" aria-label="Main">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">PB</span>Pere Bigorra</a>
+    <a class="l" href="#work">Work</a>
+    <a class="l hide-s" href="#about">About</a>
+    <a class="l cta" href="#contact">Contact</a>
+  </nav>
 </header>
 
 <main>
   <section class="hero wrap" aria-labelledby="hero-title">
-    <div class="hero-intro">
-      <h1 id="hero-title">I design clear interfaces for complex products.</h1>
-      <p class="lead">Senior product designer in Barcelona. I lead the core system apps of SEAT and CUPRA infotainment, from interaction patterns to design systems.</p>
+    <h1 id="hero-title">I design
+      <span class="mini" role="img" aria-label="Miniature car display with a navigation route and the time in Barcelona">
+        <i class="t1"><svg class="route" viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true"><path d="M8 52 C 30 50, 28 22, 52 24 S 80 10, 94 8"/></svg></i>
+        <i class="t2"><b id="mini-clock">09:41</b></i>
+        <i class="t3"></i>
+      </span>
+      interfaces<span class="pills" aria-hidden="true"><span class="pill">Automotive HMI</span><span class="pill">Design systems</span></span>
+      for complex products.</h1>
+    <p class="sub">Senior product designer in Barcelona. I lead the core system apps of SEAT and CUPRA infotainment, now running in <b>320,000+ cars</b>.</p>
+    <div class="actions">
+      <a class="btn" href="#work">See my work</a>
+      <a class="btn ghost" href="cv/PereBigorra_CV.pdf">Download CV</a>
     </div>
+    <div class="strip" aria-label="Companies and schools">
+      <small>Worked with<br>and studied at</small>
+      <span>SEAT</span><span>CUPRA</span><span>Bertrandt</span><span>Volkswagen Group</span><span>Elisava</span><span>EAE Business School</span><span>ESDi</span>
+    </div>
+  </section>
 
-    <div class="display" role="group" aria-label="At a glance">
-      <div class="status">
-        <span>Pere Bigorra · Product design</span>
-        <span>Based in Barcelona</span>
-      </div>
-      <div class="tiles">
-        <div class="tile tile-l">
-          <span class="t-label">Now</span>
-          <p class="big">Product Lead Designer for SEAT &amp; CUPRA infotainment</p>
-          <div class="readouts">
-            <div class="readout"><b>320K+</b><span>vehicles on the road</span></div>
-            <div class="readout"><b>10</b><span>vehicle models</span></div>
-            <div class="readout"><b>7</b><span>designers in my team</span></div>
+  <section class="section wrap" id="work" aria-labelledby="work-title">
+    <div class="head">
+      <h2 id="work-title">Selected work</h2>
+      <p>From software running in hundreds of thousands of cars to research-led products and business cases.</p>
+    </div>
+    <div class="worlds">
+      <a class="world w-cupra" href="cupra.html">
+        <div>
+          <div class="who"><span>SEAT &amp; CUPRA</span><span>Professional</span><span>2023 – now</span></div>
+          <h3>Designing the infotainment of 320,000+ cars</h3>
+          <p class="d">Leading 4 core system apps across 3 HMI platforms, from Front-End Developer to Product Lead Designer.</p>
+          <div class="nums">
+            <div><b>320K+</b><span>vehicles on the road</span></div>
+            <div><b>10</b><span>vehicle models</span></div>
+            <div><b>7</b><span>designers in my team</span></div>
           </div>
-        </div>
-        <a class="tile" href="cupra.html">
-          <span class="t-label">Featured case</span>
-          <h2 class="h-tile" style="font-size:22px;line-height:1.25">Designing the infotainment of 320,000+ cars</h2>
           <span class="go">Read the case</span>
-        </a>
-        <div class="tile tile-clock">
-          <span class="t-label">Local time in Barcelona</span>
-          <span class="clock" id="clock">--:--</span>
         </div>
-        <a class="tile tile-bg" href="#about">
-          <span class="t-label">Background</span>
-          <p style="font-size:17px;line-height:1.4">Front-end developer turned design lead. Master's in UX, Master's in Project Management in progress.</p>
-          <span class="go">About me</span>
-        </a>
-        <a class="tile" href="#contact">
-          <span class="t-label">Open to</span>
-          <p style="font-size:17px;line-height:1.4">Senior product design roles in complex, multi-team products.</p>
-          <span class="go">Get in touch</span>
-        </a>
-      </div>
-      <div class="dock" aria-label="Focus areas">
-        <span class="chip">Product design</span><span class="chip">UX/UI</span><span class="chip">Design systems</span><span class="chip">Automotive HMI</span><span class="chip">Product ownership</span>
-      </div>
-    </div>
-  </section>
+        <div class="media"><span>Image · Cupra cover</span></div>
+        <div class="glow" aria-hidden="true"></div>
+      </a>
 
-  <section class="band" id="work" aria-labelledby="work-title">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="work-title">Selected work</h2>
-        <p class="muted">Four projects, from shipped automotive software to research-led products.</p>
-      </div>
-      <ul class="work">
-        <li><a class="case-row" href="cupra.html">
-          <div>
-            <div class="meta"><span>Professional</span><span>SEAT &amp; CUPRA</span><span>2023 – now</span></div>
-            <h3>Designing the infotainment of 320,000+ cars</h3>
-            <p>Leading 4 core system apps across 3 HMI platforms, from Front-End Developer to Product Lead Designer.</p>
-            <span class="go">Read the case</span>
+      <a class="world w-oka" href="#work" aria-disabled="true">
+        <div>
+          <div class="who"><span>Okasional Beer</span><span>Elisava · real client</span><span>2022 – 2023</span></div>
+          <h3>Bringing a craft beer shop's expertise online</h3>
+          <p class="d">Field research in a Barcelona shop turned into Beer Lab, a taste test that recommends beers the way the staff would.</p>
+          <div class="nums">
+            <div><b>200+</b><span>craft beers to choose from</span></div>
+            <div><b>6</b><span>research methods in the field</span></div>
+            <div><b>3</b><span>personas, rookie to beer geek</span></div>
           </div>
-          <div class="ph"><span>Image · Cupra cover</span></div>
-        </a></li>
-        <li><a class="case-row" href="#work" aria-disabled="true">
-          <div>
-            <div class="meta"><span>Elisava · real client</span><span>2022 – 2023</span></div>
-            <h3>Bringing a craft beer shop's expertise online</h3>
-            <p>Field research in a Barcelona shop turned into Beer Lab, a taste test that recommends beers like the staff would. Selected for the Elisava Master Awards.</p>
-            <span class="go">Case coming soon</span>
-          </div>
-          <div class="ph"><span>Image · Okasional cover</span></div>
-        </a></li>
-        <li><a class="case-row" href="#work" aria-disabled="true">
-          <div>
-            <div class="meta"><span>Elisava · team of 4</span><span>2023</span></div>
-            <h3>Better sleep starts during the day</h3>
-            <p>An AI-powered app that turns daily habits into personalised advice for better rest, designed with responsible AI in mind.</p>
-            <span class="go">Case coming soon</span>
-          </div>
-          <div class="ph"><span>Image · Moona cover</span></div>
-        </a></li>
-        <li><a class="case-row" href="#work" aria-disabled="true">
-          <div>
-            <div class="meta"><span>EAE · Project Management</span><span>2025 – 2026</span></div>
-            <h3>Should a 60-year-old shoemaker build smart insoles?</h3>
-            <p>Strategy, business case and MVP for a traditional brand moving into digital health, from portfolio analysis to investment decision.</p>
-            <span class="go">Case coming soon</span>
-          </div>
-          <div class="ph"><span>Image · EAE cover</span></div>
-        </a></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="band" aria-labelledby="other-title">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="other-title">Other projects</h2>
-        <p class="muted">Shorter academic projects in e-commerce, service strategy, motion and 3D.</p>
-      </div>
-      <div class="cards">
-        <article class="card">
-          <div class="ph"><span>Image · Mechanical Type cover</span></div>
-          <p class="label">E-commerce UX · 2023</p>
-          <h3>Mechanical Type</h3>
-          <p>Business strategy and UX for a mechanical keyboard store: competitor analysis, design principles and three key pages.</p>
-        </article>
-        <article class="card">
-          <div class="ph"><span>Image · Swapped cover</span></div>
-          <p class="label">Service strategy · 2023</p>
-          <h3>Swapped</h3>
-          <p>A clothing-swap service with smart lockers to fight textile waste: market analysis, value proposition and business plan.</p>
-        </article>
-        <article class="card">
-          <div class="ph"><span>Image · ESDi cover</span></div>
-          <p class="label">Motion, 3D and AR · 2017 – 2021</p>
-          <h3>ESDi projects</h3>
-          <p>Motion graphics, Cinema 4D and an augmented reality card game built in Unity, from my design degree.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="band" id="about" aria-labelledby="about-title">
-    <div class="wrap">
-      <div class="about">
-        <div class="text">
-          <h2 id="about-title">About</h2>
-          <p>I started my automotive career writing the code behind the interface. Today I lead the design of it. That path shapes how I work: I design with the technical constraints in mind, and I care as much about the handoff as about the screen.</p>
-          <p>I'm at my best where ambiguity and scale meet: products with many teams, many markets and strict rules, where a clear system matters more than a pretty screen.</p>
-          <p class="muted">Outside work you'll find me on a squash court, with Red Hot Chili Peppers or The Strokes in my headphones.</p>
+          <span class="badge">Selected for the Elisava Master Awards</span>
+          <span class="go soon">Case coming soon</span>
         </div>
-        <dl class="facts">
-          <div><dt>2024 – now</dt><dd>Product Lead Designer<small>SEAT &amp; CUPRA, via Bertrandt</small></dd></div>
-          <div><dt>2025 – now</dt><dd>Innovation Project Manager<small>SEAT &amp; CUPRA, via Bertrandt</small></dd></div>
-          <div><dt>2023 – 2024</dt><dd>Front-End Developer &amp; Motion<small>SEAT &amp; CUPRA, via Bertrandt</small></dd></div>
-          <div><dt>2025 – now</dt><dd>Master's in Project Management<small>EAE Business School</small></dd></div>
-          <div><dt>2022 – 2023</dt><dd>Master's in UX Design &amp; Digital Services<small>Elisava</small></dd></div>
-          <div><dt>2017 – 2021</dt><dd>Degrees in Audiovisual Design and Smart Design<small>ESDi, Universitat Ramon Llull</small></dd></div>
-          <div><dt>Languages</dt><dd>Catalan, Spanish, English</dd></div>
-        </dl>
-      </div>
-      <div class="quotes">
-        <blockquote class="quote">
-          <p>“Pere reads the market well and shows great empathy for designing user-centred products. His analytical maturity, prudence and ability to propose staged validations reflect exactly the mindset of an innovation leader.”</p>
-          <footer><b>Eduard G. Rosicart</b>Founder &amp; CEO, Kaitaku Digital · translated from Spanish</footer>
-        </blockquote>
-        <blockquote class="quote">
-          <p>“Pere stood out for his positive attitude and commitment to every part of the learning process. His respect for others, proactivity and leadership skills point to a remarkable professional career.”</p>
-          <footer><b>Ariel Guersenzvaig</b>Director, UX Master's at Elisava · translated from Spanish</footer>
-        </blockquote>
-      </div>
+        <div class="media"><span>Image · Okasional cover</span></div>
+        <div class="glow" aria-hidden="true"></div>
+      </a>
+
+      <a class="world w-moona" href="#work" aria-disabled="true">
+        <div>
+          <div class="who"><span>Moona</span><span>Elisava · team of 4</span><span>2023</span></div>
+          <h3>Better sleep starts during the day</h3>
+          <p class="d">An AI-powered app that turns daily habits into personalised advice for better rest, designed with responsible AI in mind.</p>
+          <div class="nums">
+            <div><b>40</b><span>people surveyed</span></div>
+            <div><b>5</b><span>in-depth interviews</span></div>
+            <div><b>80%</b><span>of poor sleepers used no method to fix it</span></div>
+          </div>
+          <span class="go soon">Case coming soon</span>
+        </div>
+        <div class="media"><span>Image · Moona cover</span></div>
+        <div class="glow" aria-hidden="true"></div>
+      </a>
+
+      <a class="world w-eae" href="#work" aria-disabled="true">
+        <div>
+          <div class="who"><span>E&amp;E smart insoles</span><span>EAE · Project Management</span><span>2025 – 2026</span></div>
+          <h3>Should a 60-year-old shoemaker build smart insoles?</h3>
+          <p class="d">Strategy, business case and MVP for a traditional brand moving into digital health, from portfolio analysis to investment decision.</p>
+          <div class="nums">
+            <div><b>€235K</b><span>initial investment assessed</span></div>
+            <div><b>9.5%</b><span>internal rate of return</span></div>
+            <div><b>&lt;5 yrs</b><span>payback period</span></div>
+          </div>
+          <span class="go soon">Case coming soon</span>
+        </div>
+        <div class="media"><span>Image · EAE cover</span></div>
+        <div class="glow" aria-hidden="true"></div>
+      </a>
     </div>
   </section>
 
-  <section class="band contact" id="contact" aria-labelledby="contact-title">
-    <div class="wrap">
-      <h2 id="contact-title">Working on something complex? Let's talk.</h2>
+  <section class="section wrap" aria-labelledby="other-title" style="padding-top:0">
+    <div class="head">
+      <h2 id="other-title">Other projects</h2>
+      <p>Shorter academic projects in e-commerce, service strategy, motion and 3D.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="ph"><span>Image · Mechanical Type cover</span></div>
+        <p class="label">E-commerce UX · 2023</p>
+        <h3>Mechanical Type</h3>
+        <p>Business strategy and UX for a mechanical keyboard store: competitor analysis, design principles and three key pages.</p>
+      </article>
+      <article class="card">
+        <div class="ph"><span>Image · Swapped cover</span></div>
+        <p class="label">Service strategy · 2023</p>
+        <h3>Swapped</h3>
+        <p>A clothing-swap service with smart lockers to fight textile waste: market analysis, value proposition and business plan.</p>
+      </article>
+      <article class="card">
+        <div class="ph"><span>Image · ESDi cover</span></div>
+        <p class="label">Motion, 3D and AR · 2017 – 2021</p>
+        <h3>ESDi projects</h3>
+        <p>Motion graphics, Cinema 4D and an augmented reality card game built in Unity, from my design degree.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="about" aria-labelledby="about-title" style="padding-top:0">
+    <div class="about">
+      <div class="text">
+        <h2 id="about-title">About</h2>
+        <p class="big">I started my automotive career <b>writing the code behind the interface</b>. Today I lead the design of it.</p>
+        <p class="muted">That path shapes how I work: I design with technical constraints in mind, and I care as much about the handoff as about the screen. I'm at my best where ambiguity and scale meet: many teams, many markets and strict rules, where a clear system matters more than a pretty screen.</p>
+        <p class="muted">Outside work you'll find me on a squash court, with Red Hot Chili Peppers or The Strokes in my headphones.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>2024 – now</dt><dd>Product Lead Designer<small>SEAT &amp; CUPRA, via Bertrandt</small></dd></div>
+        <div><dt>2025 – now</dt><dd>Innovation Project Manager<small>SEAT &amp; CUPRA, via Bertrandt</small></dd></div>
+        <div><dt>2023 – 2024</dt><dd>Front-End Developer &amp; Motion<small>SEAT &amp; CUPRA, via Bertrandt</small></dd></div>
+        <div><dt>2025 – now</dt><dd>Master's in Project Management<small>EAE Business School</small></dd></div>
+        <div><dt>2022 – 2023</dt><dd>Master's in UX Design &amp; Digital Services<small>Elisava</small></dd></div>
+        <div><dt>2017 – 2021</dt><dd>Degrees in Audiovisual Design and Smart Design<small>ESDi, Universitat Ramon Llull</small></dd></div>
+        <div><dt>Languages</dt><dd>Catalan, Spanish, English</dd></div>
+      </dl>
+    </div>
+    <div class="quotes">
+      <blockquote class="quote">
+        <p>“Pere reads the market well and shows great empathy for designing user-centred products. His analytical maturity, prudence and ability to propose staged validations reflect exactly the mindset of an innovation leader.”</p>
+        <footer><b>Eduard G. Rosicart</b>Founder &amp; CEO, Kaitaku Digital · translated from Spanish</footer>
+      </blockquote>
+      <blockquote class="quote">
+        <p>“Pere stood out for his positive attitude and commitment to every part of the learning process. His respect for others, proactivity and leadership skills point to a remarkable professional career.”</p>
+        <footer><b>Ariel Guersenzvaig</b>Director, UX Master's at Elisava · translated from Spanish</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="wrap" id="contact" aria-labelledby="contact-title">
+    <div class="contact">
+      <h2 id="contact-title">Got a complex product? Let's talk.</h2>
+      <p>Based in Barcelona, working in English, Spanish and Catalan.</p>
       <div class="actions">
         <a class="btn" href="#contact">Email me</a>
         <a class="btn ghost" href="#contact">LinkedIn</a>
         <a class="btn ghost" href="cv/PereBigorra_CV.pdf">Download CV</a>
       </div>
-      <p class="pending">Email and LinkedIn links are pending: they will be added before publishing.</p>
+      <p style="font-size:13px">Email and LinkedIn links are pending: they will be added before launch.</p>
     </div>
   </section>
 </main>

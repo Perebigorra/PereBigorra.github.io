@@ -12,46 +12,41 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#challenge">Skip to content</a>
 
-<header class="nav" id="top">
-  <div class="wrap">
-    <a class="brand" href="index.html">Pere Bigorra</a>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="index.html#work">Work</a></li>
-        <li><a href="index.html#about">About</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
-      </ul>
-    </nav>
-    <a class="btn ghost" href="cv/PereBigorra_CV.pdf">Download CV</a>
-  </div>
+<header class="nav">
+  <nav class="nav-in" aria-label="Main">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">PB</span>Pere Bigorra</a>
+    <a class="l" href="index.html#work">Work</a>
+    <a class="l hide-s" href="index.html#about">About</a>
+    <a class="l cta" href="index.html#contact">Contact</a>
+  </nav>
 </header>
 
 <main>
-  <section class="wrap case-hero" aria-labelledby="case-title">
-    <a class="back" href="index.html#work">← All work</a>
-    <p class="label">SEAT &amp; CUPRA, via Bertrandt</p>
-    <h1 id="case-title">Designing the infotainment of 320,000+ SEAT &amp; CUPRA cars</h1>
-    <p class="lead">From Front-End Developer to Product Lead Designer: leading the core system apps of the central display across 3 HMI platforms.</p>
-    <dl class="metaline">
-      <div><dt>Role</dt><dd>Product Lead Designer</dd></div>
-      <div><dt>Period</dt><dd>Oct 2023 – now</dd></div>
-      <div><dt>Team</dt><dd>7 designers, 15+ stakeholder teams</dd></div>
-      <div><dt>Platforms</dt><dd>Android, UNECE, Legacy</dd></div>
-    </dl>
-    <div class="ph"><span>image 542 · Android homescreen in the car</span></div>
-  </section>
-
-  <section class="wrap band" aria-label="Key figures" style="padding-block:clamp(40px,5vw,64px)">
-    <div class="stats">
+  <div class="wrap case-top">
+    <section class="case-hero" aria-labelledby="case-title">
+      <a class="back" href="index.html#work">← All work</a>
+      <p class="who">SEAT &amp; CUPRA, via Bertrandt</p>
+      <h1 id="case-title">Designing the infotainment of 320,000+ cars</h1>
+      <p class="lead">From Front-End Developer to Product Lead Designer: leading the core system apps of the SEAT and CUPRA central display across 3 HMI platforms.</p>
+      <dl class="metaline">
+        <div><dt>Role</dt><dd>Product Lead Designer</dd></div>
+        <div><dt>Period</dt><dd>Oct 2023 – now</dd></div>
+        <div><dt>Team</dt><dd>7 designers, 15+ stakeholder teams</dd></div>
+        <div><dt>Platforms</dt><dd>Android, UNECE, Legacy</dd></div>
+      </dl>
+      <div class="ph"><span>image 542 · Android homescreen in the car</span></div>
+      <div class="glow" aria-hidden="true"></div>
+    </section>
+    <div class="stats" aria-label="Key figures">
       <div class="stat"><b>320K+</b><span>vehicles on the road</span></div>
       <div class="stat"><b>10</b><span>vehicle models</span></div>
       <div class="stat"><b>23</b><span>integrated apps</span></div>
       <div class="stat"><b>7</b><span>designers in my team</span></div>
     </div>
-  </section>
+  </div>
 
   <div class="wrap case-layout">
     <nav class="toc" aria-label="On this page">
@@ -64,7 +59,7 @@
     </nav>
 
     <div>
-      <section class="chapter split" id="challenge" aria-labelledby="ch-title">
+      <section class="chapter" id="challenge" aria-labelledby="ch-title">
         <div class="intro">
           <h2 id="ch-title">In a car, the interface competes with the road.</h2>
           <p class="muted">Every screen must work at a glance, follow strict rules and adapt to hardware that changes from model to model.</p>
@@ -78,7 +73,7 @@
         </ul>
       </section>
 
-      <section class="chapter split" id="role" aria-labelledby="role-title">
+      <section class="chapter" id="role" aria-labelledby="role-title">
         <div class="intro"><h2 id="role-title">What I owned</h2></div>
         <ul class="rows single">
           <li>Owned 4 core system apps: Homescreen, SystemUI, Menu Grid and Coachmarks.</li>
@@ -90,7 +85,7 @@
       </section>
 
       <section class="chapter" id="decisions" aria-labelledby="dec-title">
-        <div class="section-head"><h2 id="dec-title">Three problems, three decisions</h2></div>
+        <div class="intro"><h2 id="dec-title">Three problems, three decisions</h2></div>
 
         <article class="decision">
           <h3>One system, many cars</h3>
@@ -137,7 +132,7 @@
       </section>
 
       <section class="chapter" id="evolution" aria-labelledby="ev-title">
-        <div class="section-head"><h2 id="ev-title">From building the interface to leading it</h2></div>
+        <div class="intro"><h2 id="ev-title">From building the interface to leading it</h2></div>
         <ol class="timeline">
           <li><time>Oct 2023</time><h3>Front-End Developer &amp; Motion</h3><p>Implemented system apps and owned the infotainment motion framework: animation principles, transitions and interaction behaviours.</p></li>
           <li><time>Jun 2024</time><h3>Product Lead Designer</h3><p>Took ownership of the 4 core system apps and a 7-person design team across 3 HMI platforms.</p></li>
@@ -146,7 +141,7 @@
       </section>
 
       <section class="chapter" id="road" aria-labelledby="road-title">
-        <div class="section-head"><h2 id="road-title">Shipped across 3 HMI platforms</h2></div>
+        <div class="intro"><h2 id="road-title">Shipped across 3 HMI platforms</h2></div>
         <div class="grid g3">
           <figure><div class="ph"><span>image 544</span></div><figcaption>Android, current platform</figcaption></figure>
           <figure><div class="ph"><span>image 541</span></div><figcaption>UNECE: front-end views, bug fixing, animations and transitions</figcaption></figure>
@@ -155,7 +150,7 @@
       </section>
 
       <section class="chapter" id="learnings" aria-labelledby="le-title">
-        <div class="section-head"><h2 id="le-title">What this project taught me <span class="draft">Draft</span></h2></div>
+        <div class="intro"><h2 id="le-title">What this project taught me <span class="draft">Draft</span></h2></div>
         <ul class="learn">
           <li>Knowing how it's built makes design decisions faster and more realistic.</li>
           <li>At this scale, a design system is a coordination tool, not just a UI kit.</li>

@@ -1,7 +1,7 @@
 {
   // live Barcelona clock in the hero display
   const fmt = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' });
-  const clocks = [document.getElementById('clock'), document.getElementById('clock-small')].filter(Boolean);
+  const clocks = [document.getElementById('clock'), document.getElementById('clock-small'), document.getElementById('mini-clock')].filter(Boolean);
   const tick = () => { const t = fmt.format(new Date()); clocks.forEach(c => { c.textContent = t; }); };
   if (clocks.length) { tick(); setInterval(tick, 15000); }
 
