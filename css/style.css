@@ -561,3 +561,57 @@ a.card:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-und
   .esdi-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:8px;margin-inline:calc(-1 * max(4vw,16px));padding-inline:max(4vw,16px);scrollbar-width:none}
   .esdi-item{flex:0 0 70%;scroll-snap-align:center}
 }
+
+/* ---------- v8 ---------- */
+/* project accents (replace the orange inside case pages) */
+.p-cupra{--signal:#C46A2E}
+.p-oka{--signal:#B07800}
+.p-moona{--signal:#6B5BFF}
+.p-eae{--signal:#8A5A35}
+/* permanent back button */
+.back-fixed{position:fixed;z-index:21;top:14px;left:16px;display:inline-flex;align-items:center;min-height:52px;padding:0 18px;border-radius:999px;background:color-mix(in srgb,#fff 82%,transparent);backdrop-filter:blur(14px);border:1px solid rgba(0,0,0,.06);box-shadow:0 8px 30px -12px rgba(20,20,30,.25);font-weight:700;font-size:15px;text-decoration:none;color:var(--ink)}
+.back-fixed:hover{background:#fff}
+@media (max-width:760px){.back-fixed{top:auto;bottom:16px;min-height:46px}}
+/* landing scroll cue */
+.scroll-cue{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 6px;font-weight:600;font-size:15px;color:var(--muted);text-decoration:none}
+.scroll-cue:hover{color:var(--ink)}
+.scroll-cue .arrow{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;border:1.5px solid currentColor;animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+/* showcase text centred on the screen's middle line */
+.sc-text{top:0;height:100vh}
+/* EAE panel art */
+.score-art{height:100%;border-radius:20px;background:rgba(0,0,0,.18);display:flex;flex-direction:column;justify-content:center;gap:14px;padding:clamp(20px,4vw,48px);color:#F7EDE2}
+.score-art .sa-t{font-size:14px;font-weight:700;color:#F2C48D}
+.sa-r{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3em;gap:14px;align-items:center;font-size:clamp(14px,1.3vw,17px)}
+.sa-r i{display:block;height:14px;border-radius:8px;background:rgba(255,255,255,.12);position:relative;overflow:hidden}
+.sa-r i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--v);border-radius:8px;background:#D9BFA6}
+.sa-r.pick i::after{background:#F2C48D}
+.sa-r.pick span,.sa-r.pick b{color:#fff;font-weight:700}
+.sa-r b{text-align:right;font-variant-numeric:tabular-nums}
+.score-art .sa-f{margin-top:6px;font-size:14px;color:#D9BFA6}
+/* ESDi mini: descriptions + recognitions */
+.esdi-item figcaption p{font-size:14px;color:var(--muted);line-height:1.45;margin-top:4px}
+.recog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(24px,3vw,36px)}
+.recog div{display:grid;gap:4px;border-top:2px solid var(--ink);padding-top:14px}
+.recog b{font-size:17px}
+.recog span{font-size:15px;color:var(--muted)}
+@media (max-width:700px){.recog{grid-template-columns:minmax(0,1fr)}}
+/* cupra: role period per generation */
+.gen-row .when{display:inline-block;justify-self:start;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--bg);color:var(--ink);margin:2px 0 4px}
+.gen-row.now .when{background:rgba(255,255,255,.1);color:#fff}
+.gen-row.next-gen .when{background:var(--paper)}
+/* okasional single tall image */
+.tall.single{aspect-ratio:4/3}
+/* moona video in hero */
+.hero-video{margin-top:clamp(28px,4vw,48px)}
+.hero-video .yt{border-radius:var(--r-l)}
+/* lightbox */
+.case img.shot,.case .hero-img,.case .polaroids img,.case .tall img{cursor:zoom-in}
+.lb{position:fixed;inset:0;z-index:50;display:none;place-items:center;padding:clamp(12px,4vw,48px);background:rgba(10,11,14,.88);backdrop-filter:blur(6px)}
+.lb.open{display:grid;animation:lbIn .25s ease}
+@keyframes lbIn{from{opacity:0}to{opacity:1}}
+.lb img{max-width:100%;max-height:100%;width:auto;height:auto;border-radius:12px;box-shadow:0 30px 80px -20px rgba(0,0,0,.6);cursor:zoom-out}
+.lb button{position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#111;font-size:22px;font-weight:700;cursor:pointer}
+.lb .lb-cap{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);color:#ddd;font-size:14px;max-width:80%;text-align:center}
+.esdi-item{align-content:start}
+.recog div{align-content:start}

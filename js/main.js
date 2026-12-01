@@ -100,3 +100,37 @@
     h.addEventListener('pointerleave', () => h.classList.remove('lit'));
   }
 }
+{
+  // case pages: click an image to see it large, Esc or click to close
+  if (document.body.classList.contains('case')) {
+    const imgs = [...document.querySelectorAll('img.shot, .hero-img, .polaroids img, .tall img')];
+    if (imgs.length) {
+      const lb = document.createElement('div');
+      lb.className = 'lb';
+      lb.setAttribute('role', 'dialog');
+      lb.setAttribute('aria-modal', 'true');
+      lb.setAttribute('aria-label', 'Enlarged image');
+      lb.innerHTML = '<button type="button" aria-label="Close">×</button><img alt=""><p class="lb-cap"></p>';
+      document.body.appendChild(lb);
+      const big = lb.querySelector('img'), cap = lb.querySelector('.lb-cap'), btn = lb.querySelector('button');
+      let last = null;
+      const close = () => { lb.classList.remove('open'); document.body.style.overflow = ''; if (last) last.focus(); };
+      const open = img => {
+        last = img;
+        big.src = img.currentSrc || img.src;
+        big.alt = img.alt || '';
+        cap.textContent = img.alt || '';
+        lb.classList.add('open');
+        document.body.style.overflow = 'hidden';
+        btn.focus();
+      };
+      imgs.forEach(img => {
+        img.tabIndex = 0;
+        img.addEventListener('click', () => open(img));
+        img.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(img); } });
+      });
+      lb.addEventListener('click', e => { if (e.target !== cap) close(); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.classList.contains('open')) close(); });
+    }
+  }
+}
