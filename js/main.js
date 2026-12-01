@@ -31,3 +31,18 @@
     byId.forEach((_, id) => { const s = document.getElementById(id); if (s) tocObserver.observe(s); });
   }
 }
+{
+  // load YouTube only when the visitor presses play
+  document.querySelectorAll('.yt').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.id;
+      const f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0';
+      f.title = btn.getAttribute('aria-label') || 'Video';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      f.allowFullscreen = true;
+      btn.replaceChildren(f);
+      btn.style.cursor = 'default';
+    }, { once: true });
+  });
+}
