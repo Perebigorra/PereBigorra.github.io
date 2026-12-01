@@ -46,3 +46,32 @@
     }, { once: true });
   });
 }
+{
+  // projects: reveal on enter, and swap the sticky text to match the image in view
+  const panels = [...document.querySelectorAll('.sc-proj')];
+  const items = [...document.querySelectorAll('.sc-item')];
+  const reveals = [...document.querySelectorAll('.reveal')];
+  if ('IntersectionObserver' in window) {
+    const revealObserver = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); revealObserver.unobserve(e.target); }
+    }), { threshold: 0.15 });
+    reveals.forEach(r => revealObserver.observe(r));
+    let cur = 0;
+    const setActive = i => {
+      if (i === cur || !items[i]) return;
+      const fwd = i > cur;
+      items[cur].classList.remove('on');
+      items[cur].classList.toggle('up', fwd);
+      items[i].classList.remove('up');
+      if (!fwd) { items[i].classList.add('up'); void items[i].offsetWidth; items[i].classList.remove('up'); }
+      items[i].classList.add('on');
+      cur = i;
+    };
+    const stageObserver = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) setActive(Number(e.target.dataset.i));
+    }), { rootMargin: '-45% 0px -45% 0px' });
+    panels.forEach(p => stageObserver.observe(p));
+  } else {
+    reveals.forEach(r => r.classList.add('in'));
+  }
+}
