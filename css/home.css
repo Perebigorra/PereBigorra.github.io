@@ -148,3 +148,21 @@
 .fp-go{min-height:56px;padding:0 30px;font-size:18px}
 .fp-cupra .fp-top,.fp-oka .fp-top,.fp-cupra .fp-bar,.fp-oka .fp-bar{text-shadow:0 1px 18px rgba(0,0,0,.45)}
 @media (max-width:700px){.fp-go{min-height:50px;padding:0 24px;font-size:16px}.fp-line{font-size:19px}}
+/* v5 · boot lasts exactly 1s: 0.75s on screen + 0.25s fade */
+.boot{transition:opacity .25s ease,visibility .25s}
+.boot-mark{animation:bootMark .35s 0s cubic-bezier(.2,.7,.2,1) forwards}
+.boot-name{animation:bootFade .3s .15s ease forwards}
+.boot-ambient{animation:bootSweep .7s 0s cubic-bezier(.6,0,.2,1) forwards}
+/* v5 · EAE as a compact secondary case */
+.also{padding-block:clamp(48px,7vw,96px) clamp(16px,2vw,24px)}
+.also-card{display:grid;grid-template-columns:clamp(140px,18vw,240px) minmax(0,1fr) auto;align-items:center;gap:clamp(16px,2.4vw,32px);padding:clamp(12px,1.4vw,16px);border-radius:var(--r-l);background:var(--paper);text-decoration:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);transition:box-shadow .25s ease}
+.also-card:hover{box-shadow:inset 0 0 0 1px #EB2637}
+.also-card:focus-visible{outline:3px solid var(--signal);outline-offset:4px}
+.also-card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:#EB2637}
+.also-txt{display:grid;gap:6px}
+.also-k{font-size:14px;color:var(--muted)}
+.also-txt b{font-size:clamp(20px,2vw,28px);line-height:1.15;letter-spacing:-0.02em;font-weight:700}
+.also-m{font-size:15px;color:var(--muted)}
+.also-go{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:#EB2637;color:#fff;font-weight:700;font-size:16px;white-space:nowrap}
+@media (max-width:760px){.also-card{grid-template-columns:minmax(0,1fr)}.also-go{justify-self:start}}
+.hero .sub b{white-space:nowrap}

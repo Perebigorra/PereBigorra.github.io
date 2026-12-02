@@ -15,7 +15,7 @@
     if (boot) boot.remove();
     body.classList.add('booted');
   } else {
-    setTimeout(finish, 1400);
+    setTimeout(finish, 750);
     boot.addEventListener('click', finish);
     window.addEventListener('keydown', finish, { once: true });
     window.addEventListener('wheel', finish, { once: true, passive: true });

@@ -207,3 +207,7 @@ img.shot.rv.in{transform:none}
 .stat b{display:block;white-space:nowrap;font-size:min(clamp(40px,5vw,72px),19cqi)}
 .nx-eae .nx-bg img{right:7%;bottom:26%;width:min(36%,440px)}
 @media (max-width:760px){.nx-eae .nx-bg img{width:80%;right:10%;bottom:96px}}
+/* v5 · full system iteration tag on generation images */
+.gimg{position:relative}
+.gimg img{display:block;width:100%}
+.iter-tag{position:absolute;left:12px;top:12px;padding:7px 12px;border-radius:999px;background:rgba(10,12,15,.72);color:#fff;font-size:13px;font-weight:700;backdrop-filter:blur(8px)}
