@@ -33,12 +33,17 @@
     const txt = el.textContent;
     const m = txt.match(/^([^0-9]*)([0-9][0-9,.]*)(.*)$/);
     if (!m) return;
-    const pre = m[1], raw = m[2], post = m[3];
-    const dec = (raw.split('.')[1] || '').length;
-    const target = parseFloat(raw.replace(/,/g, ''));
+    const pre = m[1], post = m[3];
+    const en = (document.documentElement.lang || 'en') === 'en';
+    const dSep = en ? '.' : ',', gSep = en ? ',' : '.';
+    const raw = m[2].replace(/[.,]$/, '');
+    const clean = raw.split(gSep).join('');
+    const dec = (clean.split(dSep)[1] || '').length;
+    const target = parseFloat(clean.replace(dSep, '.'));
     if (!isFinite(target)) return;
     const t0 = performance.now(), dur = 1100;
-    const fmt = v => pre + (dec ? v.toFixed(dec) : Math.round(v).toLocaleString('en-US')) + post;
+    const nf = new Intl.NumberFormat(en ? 'en-US' : 'de-DE', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+    const fmt = v => pre + nf.format(v) + m[2].slice(raw.length) + post;
     const step = t => {
       const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
       el.textContent = fmt(target * e);

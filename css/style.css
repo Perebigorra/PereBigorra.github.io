@@ -9,7 +9,7 @@ LAYOUT  centred hero, full-width case panels with rounded corners, left-aligned 
 :root{
   color-scheme:light;
   --bg:#F3F3F1;--paper:#FFFFFF;--ink:#16171A;--muted:#64666C;--line:#DCDDDF;
-  --accent:#2F5BEA;--signal:#FF6A2B;
+  --accent:#2F5BEA;--signal:#0A7D91;
   --screen:#16181C;--tile:#24272D;--tile-2:#2D3138;--screen-ink:#F1F3F6;--screen-muted:#9AA1AD;--ambient:#7EA0FF;
   --draft:#FFE066;
   --max:1280px;--r-xl:32px;--r-l:22px;--r-m:14px;
