@@ -77,3 +77,93 @@ img.shot.rv.in{transform:none}
 .ch-red .ch-name{font-size:min(8.5vw,17vh,150px)}
 @media (max-height:760px){.ch-lead{display:none}}
 @media (max-width:760px){.ch-bar{padding-bottom:84px}}
+
+/* ---------- v3: tighter rhythm, more visual, less reading ---------- */
+.case-top{padding-top:clamp(28px,3.5vw,48px)}
+.case-top .stats{padding-bottom:clamp(20px,2.4vw,32px);gap:12px}
+.part{padding-top:clamp(48px,5.5vw,80px);margin-bottom:0}
+.part span{font-size:clamp(44px,5vw,76px)}
+.part h2{font-size:clamp(28px,3.4vw,46px)}
+.chapter{padding-block:clamp(24px,3vw,44px);border-top:0}
+.part+.chapter{padding-top:clamp(20px,2.4vw,32px)}
+.intro{gap:8px;margin-bottom:clamp(14px,1.8vw,22px)}
+.intro p.muted,.chapter>p.muted{font-size:16px;line-height:1.5;max-width:62ch}
+.h-sec{font-size:clamp(21px,2vw,28px);max-width:30ch}
+.tldr{margin-bottom:clamp(8px,1vw,12px)}
+.tldr p{font-size:15px}
+
+/* lists become scannable cards */
+.rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}
+.rows li{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;align-content:start;padding:18px 20px;border-top:0;border-radius:var(--r-m);background:var(--paper);border-left:3px solid var(--signal)}
+.rows li b{font-size:16px}
+.rows li span{font-size:14px;line-height:1.45}
+.rows.single{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.rows.single li{font-size:15px;line-height:1.45}
+.hmw{font-size:clamp(20px,2.2vw,28px);padding:clamp(20px,2.4vw,30px)}
+
+/* methods, insights, personas: compact tiles */
+.methods{gap:10px;grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+.method{padding:16px;gap:4px}
+.method b{font-size:15px}
+.method span{font-size:13px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.insights{gap:12px}
+.insight{padding:clamp(18px,2vw,24px);gap:8px}
+.insight b{font-size:18px}
+.insight span{font-size:14px}
+.big-find{margin-top:12px;padding:clamp(18px,2.2vw,26px);font-size:clamp(18px,1.8vw,23px)}
+.personas{gap:12px}
+.persona{padding:20px;gap:6px}
+.persona dl{gap:0}
+.persona dt{margin-top:6px}
+.persona dd{font-size:14px}
+.vp{margin-top:12px;padding:clamp(18px,2.4vw,28px);font-size:clamp(16px,1.5vw,19px)}
+
+/* visuals take the lead in two-column blocks */
+.artefact{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(18px,2.4vw,32px);margin-top:0}
+.artefact.rev{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
+.findings{gap:8px}
+.findings li{padding:12px 14px;font-size:14px}
+.decs{gap:12px}
+.dec{grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);padding:clamp(16px,2vw,24px);gap:clamp(16px,2.4vw,32px)}
+.dec .txt{gap:8px}
+.dec .txt p{font-size:14px}
+.dec h3{font-size:clamp(20px,1.8vw,24px)}
+.tall{aspect-ratio:4/3}
+.polaroids{padding:clamp(16px,2vw,28px) 8px}
+@media (max-width:860px){.artefact,.artefact.rev,.dec{grid-template-columns:minmax(0,1fr)}}
+
+/* cupra blocks */
+.flow li{padding:16px}
+.facts3{margin-top:16px;gap:16px}
+.facts3 span{font-size:14px}
+.gens{gap:12px}
+.gen-row{gap:clamp(16px,2.4vw,28px)}
+.gen-row dd{font-size:14px}
+.gen-row dt{margin-top:6px}
+.sub-h{margin:clamp(20px,2.4vw,32px) 0 10px}
+.feature{gap:clamp(14px,2vw,24px)}
+.inits{gap:12px}
+.ini{padding:clamp(16px,2vw,22px);gap:8px}
+.ini p{font-size:14px}
+
+/* eae blocks */
+.swot{gap:10px}
+.swot div{padding:16px}
+.swot ul{font-size:14px}
+.score{gap:8px}
+.score .row{padding:12px 18px}
+.cf{padding:clamp(18px,2.4vw,28px);gap:14px}
+.cf .cols{height:180px}
+
+/* learnings and next */
+.learn{gap:12px}
+.learn li{padding:20px;font-size:17px}
+.next{margin-block:clamp(32px,4vw,56px)}
+.note{margin-top:16px}
+/* how-might-we beside its context, 4 cards in one row */
+.hmw{max-width:none}
+.rows{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.chapter>.h-sec[style]{margin-top:clamp(18px,2vw,26px)!important}
+.chapter>.rows[style]{margin-top:12px!important}
+.rows{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+.part.p-research span{color:transparent}
