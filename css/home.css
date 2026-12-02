@@ -175,3 +175,6 @@
 .xp .fp-bar{border-top-color:rgba(255,255,255,.3)}
 .xp .fp-go{background:#fff;color:#111}
 @media (max-width:760px){.xp-in{grid-template-columns:minmax(0,1fr)}.xp-img{justify-self:start;max-width:320px}.xp .fp-bar div:nth-child(3){display:none}.xp .fp-go{margin-left:0}}
+/* v7 · slightly darker covers for legibility */
+.fp-cupra .fp-shade{background:linear-gradient(180deg,rgba(0,0,0,.65) 0%,rgba(0,0,0,.18) 38%,rgba(0,0,0,.18) 62%,rgba(0,0,0,.78) 100%)}
+.fp-oka .fp-shade{background:linear-gradient(180deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.62) 45%,rgba(0,0,0,.82) 100%)}
