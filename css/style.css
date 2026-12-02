@@ -618,3 +618,15 @@ a.card:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-und
 
 .case-hero.w-eae .back,.case-hero.w-eae .metaline{border-color:rgba(255,255,255,.3)}
 .case-hero.w-eae .tag-fict{background:#fff;color:#EB2637}
+
+/* ---------- v9: tl;dr, esdi head ---------- */
+.tldr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 clamp(16px,2vw,24px)}
+.tldr div{background:var(--paper);border-radius:var(--r-m);padding:20px 22px;display:grid;gap:6px;align-content:start;border-top:3px solid var(--signal)}
+.tldr b{font-size:13px;font-weight:700;color:var(--signal)}
+.tldr p{font-size:16px;line-height:1.45}
+@media (max-width:760px){.tldr{grid-template-columns:minmax(0,1fr)}}
+.esdi-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-bottom:clamp(28px,4vw,48px)}
+.esdi-head p{color:var(--muted);font-size:clamp(17px,1.6vw,20px);line-height:1.5;margin-top:16px;max-width:30em}
+.esdi-head img{width:100%;height:auto;border-radius:var(--r-l)}
+@media (max-width:860px){.esdi-head{grid-template-columns:minmax(0,1fr)}}
+.contact-bar .btn:first-child{text-transform:none}
