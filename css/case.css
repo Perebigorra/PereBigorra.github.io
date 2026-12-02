@@ -167,3 +167,5 @@ img.shot.rv.in{transform:none}
 .chapter>.rows[style]{margin-top:12px!important}
 .rows{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
 .part.p-research span{color:transparent}
+/* mobile: the side gradient doesn't reach the text, use a bottom-up scrim */
+@media (max-width:760px){.ch-light .ch-shade{background:linear-gradient(0deg,rgba(240,241,255,.97) 0%,rgba(240,241,255,.92) 55%,rgba(240,241,255,.35) 80%,rgba(240,241,255,0) 100%)}}

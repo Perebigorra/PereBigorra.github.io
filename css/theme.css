@@ -1,0 +1,44 @@
+/* Dark theme (default) + theme and language controls */
+html[data-theme=dark]{color-scheme:dark;
+  --bg:#0F1012;--paper:#191B1F;--ink:#ECEDEF;--muted:#9EA2AA;--line:#2B2E34;
+  --accent:#8FA8FF;--signal:#FF7A3D;
+  --screen:#24272D;--tile:#2E323A;--tile-2:#373C45}
+html[data-theme=dark] .p-cupra{--signal:#EA9A62}
+html[data-theme=dark] .p-oka{--signal:#FFC43D}
+html[data-theme=dark] .p-moona{--signal:#A79BFF}
+html[data-theme=dark] .p-eae{--signal:#FF5E6B}
+html[data-theme=dark] .nav-in{background:color-mix(in srgb,#17191C 80%,transparent);border-color:rgba(255,255,255,.09);box-shadow:0 8px 30px -12px rgba(0,0,0,.6)}
+html[data-theme=dark] .nav-in a.l:hover{background:rgba(255,255,255,.08)}
+html[data-theme=dark] .nav-in .cta,html[data-theme=dark] .btn:not(.ghost),html[data-theme=dark] .sc-go,html[data-theme=dark] .sc-badge{color:var(--bg)}
+html[data-theme=dark] .mark{box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)}
+html[data-theme=dark] .strip span{color:var(--muted)}
+html[data-theme=dark] .ph span{background:var(--paper)}
+html[data-theme=dark] .toc a:hover,html[data-theme=dark] .flow li::before,html[data-theme=dark] .loop li::before,html[data-theme=dark] .steps li::before{color:var(--bg)}
+html[data-theme=dark] .back-fixed{background:color-mix(in srgb,#17191C 80%,transparent);border-color:rgba(255,255,255,.09);color:var(--ink)}
+html[data-theme=dark] .back-fixed:hover{background:#22252A}
+html[data-theme=dark] .grain{mix-blend-mode:overlay;opacity:.09}
+html[data-theme=dark] .ng-ph{background:repeating-linear-gradient(135deg,transparent 0 10px,rgba(255,255,255,.04) 10px 20px)}
+html[data-theme=dark] .contact-bar{background:var(--paper);box-shadow:inset 0 0 0 1px var(--line)}
+html[data-theme=dark] .insight,html[data-theme=dark] .vp,html[data-theme=dark] .gen-row.now,html[data-theme=dark] .flow li.me,html[data-theme=dark] .map .core{background:var(--screen)}
+html[data-theme=dark] .gen-row.now{box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+html[data-theme=dark] .next:not([style]){background:#FFD23F}
+html[data-theme=dark] .quote{box-shadow:inset 0 0 0 1px var(--line)}
+html[data-theme=dark] .tldr div,html[data-theme=dark] .rows li,html[data-theme=dark] .method,html[data-theme=dark] .persona,html[data-theme=dark] .dec,html[data-theme=dark] .hmw{box-shadow:inset 0 0 0 1px rgba(255,255,255,.04)}
+
+/* controls in the nav */
+.ctl{display:inline-grid;place-items:center;min-width:40px;height:40px;padding:0 10px;border-radius:999px;border:0;background:transparent;color:var(--ink);font:600 13px/1 var(--f);cursor:pointer}
+.ctl:hover{background:rgba(127,127,127,.14)}
+.ctl svg{width:18px;height:18px}
+html[data-theme=dark] .ctl .i-moon{display:none}
+html:not([data-theme=dark]) .ctl .i-sun{display:none}
+.lang{position:relative}
+.lang summary{list-style:none}
+.lang summary::-webkit-details-marker{display:none}
+.lang[open] .lang-menu{display:grid}
+.lang-menu{display:none;position:absolute;top:calc(100% + 8px);right:0;min-width:150px;padding:6px;border-radius:14px;background:var(--paper);box-shadow:0 12px 40px -12px rgba(0,0,0,.45),inset 0 0 0 1px var(--line);z-index:30}
+.lang-menu a{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border-radius:10px;text-decoration:none;font-size:14px;color:var(--ink)}
+.lang-menu a:hover{background:rgba(127,127,127,.12)}
+.lang-menu a[aria-current]{font-weight:700}
+.lang-menu a span{color:var(--muted);font-size:12px}
+@media (max-width:420px){.nav-in .brand{font-size:0;gap:0;padding-right:4px}.nav-in .brand .mark{font-size:10px}}
+html[data-theme=dark] .toc a.on,html[data-theme=dark] .toc a.toc-part.on{color:#111}

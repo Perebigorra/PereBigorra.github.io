@@ -3,3 +3,8 @@
 Personal portfolio. Plain HTML, CSS and JavaScript, published with GitHub Pages at https://perebigorra.github.io
 
 Status: draft (pages carry `noindex` until launch).
+
+## Idiomas (EN / CA / ES)
+- El inglés es la fuente: edita solo `index.html`, `cupra.html`, etc.
+- Traducciones en `tools/i18n_ca.json` y `tools/i18n_es.json` (clave = texto en inglés).
+- Regenera `/ca/` y `/es/` con `python3 tools/i18n_build.py`. El script lista los textos que quedan sin traducir.
