@@ -22,7 +22,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20261202180222">
+<link rel="stylesheet" href="css/style.css?v=20261202181435">
+<link rel="stylesheet" href="css/case.css?v=20261202181618">
 </head>
 <body id="top" class="case p-cupra">
 <a class="skip" href="#challenge">Skip to content</a>
@@ -34,23 +35,33 @@
     <a class="l cta" href="index.html#contact">Contact</a>
   </nav>
 </header>
+<div class="progress" aria-hidden="true"><i></i></div>
+<svg class="grain" aria-hidden="true"><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#noise)"/></svg>
 <a class="back-fixed" href="index.html#work" aria-label="Back to all work">← Back</a>
 
 <main>
-  <div class="wrap case-top">
-    <section class="case-hero" aria-labelledby="case-title">
-      <p class="who">SEAT &amp; CUPRA, via Bertrandt</p>
-      <h1 id="case-title">Leading design decisions for 320,000+ cars</h1>
-      <p class="lead">I conceptualise and design the CUPRA and SEAT brand apps for the central display, now on the next generation of the platform. Along the way, I made the case for a new app, led EU AI Act compliance and pitched an innovation project to SEAT's CEO.</p>
-      <dl class="metaline">
+  <section class="ch ch-dark" aria-labelledby="case-title">
+    <div class="ch-bg" aria-hidden="true"><img class="ch-photo" src="assets/cupra/cover.jpg" alt="" width="1800" height="1160" decoding="async" fetchpriority="high"></div>
+    <div class="ch-shade" aria-hidden="true"></div>
+    <div class="ch-top">
+      <p class="ch-who">SEAT &amp; CUPRA, via Bertrandt</p>
+      <p class="ch-name" aria-hidden="true">CUPRA</p>
+      <h1 class="ch-title" id="case-title">Leading design decisions for 320,000+ cars</h1>
+      <p class="ch-lead">I conceptualise and design the CUPRA and SEAT brand apps for the central display, now on the next generation of the platform. Along the way, I made the case for a new app, led EU AI Act compliance and pitched an innovation project to SEAT's CEO.</p>
+      
+    </div>
+    <div class="ch-bar">
+      <dl class="ch-meta">
         <div><dt>Role</dt><dd>Product Lead Designer</dd></div>
         <div><dt>Period</dt><dd>Oct 2023 – now</dd></div>
         <div><dt>Works with</dt><dd>15+ stakeholder teams</dd></div>
         <div><dt>Brands</dt><dd>SEAT, CUPRA, with Volkswagen and Škoda</dd></div>
       </dl>
-      <img class="hero-img" src="assets/cupra/cover.jpg" alt="CUPRA cockpit at night with the central display showing the Android homescreen" width="1800" height="1160" decoding="async">
-      <div class="glow" aria-hidden="true"></div>
-    </section>
+      <a class="ch-scroll" href="#part-1">Scroll <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
+
+  <div class="wrap case-top">
     <div class="stats" aria-label="Scope at a glance">
       <div class="stat"><b>320K+</b><span>vehicles on the road</span></div>
       <div class="stat"><b>10</b><span>vehicle models</span></div>
@@ -226,6 +237,7 @@
 <footer class="footer">
   <div class="wrap"><span>© <span id="year">2026</span> Pere Bigorra</span><a href="#top">Back to top</a></div>
 </footer>
-<script src="js/main.js?v=20261202180222"></script>
+<script src="js/main.js?v=20261202181435"></script>
+<script src="js/case.js?v=20261202181435"></script>
 </body>
 </html>

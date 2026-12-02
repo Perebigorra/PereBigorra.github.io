@@ -22,7 +22,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20261202180222">
+<link rel="stylesheet" href="css/style.css?v=20261202181435">
+<link rel="stylesheet" href="css/case.css?v=20261202181618">
 </head>
 <body id="top" class="case p-moona">
 <a class="skip" href="#part-1">Skip to content</a>
@@ -34,23 +35,33 @@
     <a class="l cta" href="index.html#contact">Contact</a>
   </nav>
 </header>
+<div class="progress" aria-hidden="true"><i></i></div>
+<svg class="grain" aria-hidden="true"><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#noise)"/></svg>
 <a class="back-fixed" href="index.html#work" aria-label="Back to all work">← Back</a>
 
 <main>
-  <div class="wrap case-top">
-    <section class="case-hero w-moona" aria-labelledby="case-title">
-      <p class="who">Moona · Master's thesis, Elisava</p>
-      <h1 id="case-title">Better sleep starts during the day</h1>
-      <p class="lead">An AI-powered app that turns daily habits into personalised advice for better rest. Research showed that most sleep problems start long before bedtime.</p>
-      <dl class="metaline">
+  <section class="ch ch-light" aria-labelledby="case-title">
+    <div class="ch-bg" aria-hidden="true"><img class="ch-photo" src="assets/moona/bg.jpg" alt="" width="2400" height="1350" decoding="async" fetchpriority="high" style="object-position:65% center"></div>
+    <div class="ch-shade" aria-hidden="true"></div>
+    <div class="ch-top">
+      <p class="ch-who">Moona · Master's thesis, Elisava</p>
+      <p class="ch-name" aria-hidden="true">MOONA</p>
+      <h1 class="ch-title" id="case-title">Better sleep starts during the day</h1>
+      <p class="ch-lead">An AI-powered app that turns daily habits into personalised advice for better rest. Research showed that most sleep problems start long before bedtime.</p>
+      
+    </div>
+    <div class="ch-bar">
+      <dl class="ch-meta">
         <div><dt>Role</dt><dd>Team lead: planning and timings, UX, research, motion design</dd></div>
         <div><dt>Period</dt><dd>Mar – Jul 2023</dd></div>
         <div><dt>Team</dt><dd>Pere Bigorra, Clara García, Raquel García, Arnau Tortosa</dd></div>
         <div><dt>Brief</dt><dd>United Nations Sustainable Development Goal 3: good health and well-being</dd></div>
       </dl>
-      <div class="hero-video"><button class="yt" type="button" data-id="dKO_08xSNCs" aria-label="Play video: Moona project presentation"><img src="https://i.ytimg.com/vi/dKO_08xSNCs/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play" aria-hidden="true"></span></button></div>
-      <div class="glow" aria-hidden="true"></div>
-    </section>
+      <a class="ch-scroll" href="#part-1">Scroll <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
+
+  <div class="wrap case-top">
     <div class="stats" aria-label="Research in numbers">
       <div class="stat"><b>40</b><span>people surveyed about their sleep</span></div>
       <div class="stat"><b>5</b><span>in-depth interviews with poor sleepers</span></div>
@@ -58,6 +69,7 @@
       <div class="stat"><b>0–100</b><span>a single, clear sleep quality score</span></div>
     </div>
     <div class="tldr" aria-label="In short"><div><b>Challenge</b><p>Help people sleep better, a problem more than half of the people we surveyed have.</p></div><div><b>My role</b><p>Team lead: planning and timings, UX, research and motion design.</p></div><div><b>Outcome</b><p>An AI app built on one insight: sleep problems start during the day. With a business model to launch it.</p></div></div>
+    <div class="first-video"><button class="yt" type="button" data-id="dKO_08xSNCs" aria-label="Play video: Moona project presentation"><img src="https://i.ytimg.com/vi/dKO_08xSNCs/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="play" aria-hidden="true"></span></button></div>
   </div>
 
   <div class="wrap case-layout">
@@ -219,6 +231,7 @@
 <footer class="footer">
   <div class="wrap"><span>© <span id="year">2026</span> Pere Bigorra</span><a href="#top">Back to top</a></div>
 </footer>
-<script src="js/main.js?v=20261202180222"></script>
+<script src="js/main.js?v=20261202181435"></script>
+<script src="js/case.js?v=20261202181435"></script>
 </body>
 </html>

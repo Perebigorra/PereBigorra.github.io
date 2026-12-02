@@ -22,7 +22,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20261202180222">
+<link rel="stylesheet" href="css/style.css?v=20261202181435">
+<link rel="stylesheet" href="css/case.css?v=20261202181618">
 </head>
 <body id="top" class="case p-eae">
 <a class="skip" href="#part-1">Skip to content</a>
@@ -34,24 +35,33 @@
     <a class="l cta" href="index.html#contact">Contact</a>
   </nav>
 </header>
+<div class="progress" aria-hidden="true"><i></i></div>
+<svg class="grain" aria-hidden="true"><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#noise)"/></svg>
 <a class="back-fixed" href="index.html#work" aria-label="Back to all work">← Back</a>
 
 <main>
-  <div class="wrap case-top">
-    <section class="case-hero w-eae" aria-labelledby="case-title">
-      <p class="who">EAE Business School · Master in Project Management</p>
-      <h1 id="case-title">Should a 60-year-old shoemaker build smart insoles?</h1>
-      <p class="lead">A strategy and business case for E&amp;E, a traditional footwear brand moving into digital health: from portfolio analysis to an investment decision and an MVP.</p>
-      <span class="tag-fict">Fictional academic case study</span>
-      <dl class="metaline">
+  <section class="ch ch-red" aria-labelledby="case-title">
+    <div class="ch-bg" aria-hidden="true"><img class="ch-fit" src="assets/eae/cover-fit.jpg" alt="" width="960" height="540" decoding="async"></div>
+    <div class="ch-shade" aria-hidden="true"></div>
+    <div class="ch-top">
+      <p class="ch-who">EAE Business School · Master in Project Management</p>
+      <p class="ch-name" aria-hidden="true">E&amp;E INSOLES</p>
+      <h1 class="ch-title" id="case-title">Should a 60-year-old shoemaker build smart insoles?</h1>
+      <p class="ch-lead">A strategy and business case for E&amp;E, a traditional footwear brand moving into digital health: from portfolio analysis to an investment decision and an MVP.</p>
+      <span class="ch-tag">Fictional academic case study</span>
+    </div>
+    <div class="ch-bar">
+      <dl class="ch-meta">
         <div><dt>Type</dt><dd>Individual academic project</dd></div>
         <div><dt>Period</dt><dd>Dec 2025 – Jan 2026</dd></div>
         <div><dt>Company</dt><dd>E&amp;E, fictional footwear brand</dd></div>
         <div><dt>Tools</dt><dd>SWOT, VRIO, weighted scoring, NPV, IRR, VPC</dd></div>
       </dl>
+      <a class="ch-scroll" href="#part-1">Scroll <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
 
-      <div class="glow" aria-hidden="true"></div>
-    </section>
+  <div class="wrap case-top">
     <div class="stats" aria-label="Business case in numbers">
       <div class="stat"><b>€235K</b><span>initial investment assessed</span></div>
       <div class="stat"><b>€18.7K</b><span>net present value over 6 years</span></div>
@@ -161,6 +171,7 @@
 <footer class="footer">
   <div class="wrap"><span>© <span id="year">2026</span> Pere Bigorra</span><a href="#top">Back to top</a></div>
 </footer>
-<script src="js/main.js?v=20261202180222"></script>
+<script src="js/main.js?v=20261202181435"></script>
+<script src="js/case.js?v=20261202181435"></script>
 </body>
 </html>
