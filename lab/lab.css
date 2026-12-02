@@ -89,3 +89,29 @@
   .n-fp{top:auto;bottom:118px}
 }
 @media (max-width:700px){.n-fp{display:none}}
+
+/* ---------- v4 polish ---------- */
+/* thumbnails: bigger, more air above the bar (all projects) */
+.fp-thumbs{gap:10px;padding:0 16px clamp(28px,4vh,44px)}
+.fp-thumbs img{width:clamp(88px,9.5vw,148px);border-radius:8px}
+.fp:not(.fp-cupra) .fp-thumbs{position:relative;left:auto;bottom:auto;transform:none;padding:0 16px clamp(28px,4vh,44px)}
+/* Okasional: darkened shop photo, white text */
+.fp-oka{color:#fff;background:#111}
+.fp-oka .fp-bg{inset:0!important;display:grid}
+.fp-oka .fp-shade{background:linear-gradient(180deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.78) 100%)}
+.fp-oka .fp-bar{border-top-color:rgba(255,255,255,.22)}
+.fp-oka .fp-go{background:#FFD23F;color:#151515}
+/* Moona: light photo, black text */
+.fp-moona{color:#141414;background:#EEF0FF}
+.fp-moona .fp-bg{inset:0!important;display:grid}
+.fp-moona .fp-shade{background:linear-gradient(90deg,rgba(240,241,255,.92) 0%,rgba(240,241,255,.7) 40%,rgba(240,241,255,0) 70%),linear-gradient(0deg,rgba(240,241,255,.92) 0%,rgba(240,241,255,0) 30%)}
+.fp-moona .fp-bar{border-top-color:rgba(0,0,0,.15)}
+.fp-moona .fp-go{background:#141414;color:#fff}
+.fp-moona .fp-thumbs img{box-shadow:0 8px 20px -10px rgba(40,30,120,.45)}
+/* academic section: more space after the last project */
+.lab .esdi-mini{padding-top:clamp(88px,11vw,150px)!important}
+/* cupra note pointing at the central screen (positioned by script) */
+.n-cupra{bottom:auto;right:auto;transform:rotate(-4deg);display:flex;align-items:flex-end;gap:6px}
+.n-cupra svg{width:62px;height:36px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transform:translateY(-14px)}
+.fp:not(.fp-cupra) .n-fp{left:max(4vw,16px);right:auto;bottom:auto;top:clamp(250px,33vh,320px);transform:rotate(-3deg)}
+.fp-moona .fp-bg .bg-photo{object-position:65% center}

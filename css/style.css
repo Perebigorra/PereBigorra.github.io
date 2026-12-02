@@ -34,7 +34,7 @@ p{margin:0}
 .nav{position:sticky;top:14px;z-index:20;display:flex;justify-content:center;padding-inline:12px;pointer-events:none}
 .nav-in{pointer-events:auto;display:flex;align-items:center;gap:6px;padding:6px 6px 6px 8px;border-radius:999px;background:color-mix(in srgb,#fff 78%,transparent);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(255,255,255,.8) inset,0 8px 30px -12px rgba(20,20,30,.25);border:1px solid rgba(0,0,0,.06);max-width:100%;flex-wrap:wrap;justify-content:center}
 .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:15px;padding:0 10px 0 2px;min-height:40px}
-.mark{width:30px;height:20px;border-radius:6px;background:var(--screen);display:grid;place-items:center;color:#fff;font-size:10px;font-weight:700;letter-spacing:.02em;box-shadow:0 0 0 2px #fff,0 2px 0 2px var(--ambient)}
+.mark{width:30px;height:20px;border-radius:6px;background:var(--screen);display:grid;place-items:center;color:#fff;font-size:10px;font-weight:700;letter-spacing:.02em;}
 .nav-in a.l{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px}
 .nav-in a.l:hover{background:rgba(0,0,0,.05)}
 .nav-in .cta{background:var(--ink);color:#fff}
@@ -630,3 +630,8 @@ a.card:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-und
 .esdi-head img{width:100%;height:auto;border-radius:var(--r-l)}
 @media (max-width:860px){.esdi-head{grid-template-columns:minmax(0,1fr)}}
 .contact-bar .btn:first-child{text-transform:none}
+
+/* v10: ESDi head without cover, closer to recommendations */
+.esdi-head{grid-template-columns:minmax(0,1fr)}
+.esdi-head p{max-width:42em}
+.esdi-mini{padding-bottom:clamp(32px,4vw,48px)}
