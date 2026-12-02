@@ -115,3 +115,27 @@
 .n-cupra svg{width:62px;height:36px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transform:translateY(-14px)}
 .fp:not(.fp-cupra) .n-fp{left:max(4vw,16px);right:auto;bottom:auto;top:clamp(250px,33vh,320px);transform:rotate(-3deg)}
 .fp-moona .fp-bg .bg-photo{object-position:65% center}
+
+/* ---------- v6 polish ---------- */
+/* cupra arrow flipped to point down at the screen */
+.n-cupra svg{transform:scaleY(-1) translateY(-4px)}
+/* each note in its own place, away from titles and subtitles */
+.fp-oka .n-fp{left:auto;right:7vw;top:44%;bottom:auto;transform:rotate(-7deg)}
+.fp-moona .n-fp{left:max(4vw,16px);right:auto;top:52%;bottom:auto;transform:rotate(3deg)}
+.fp-eae .n-fp{left:auto;right:5vw;top:58%;bottom:auto;transform:rotate(-2deg)}
+/* hold each project on screen longer before the next one slides in */
+.fp:not(:last-child){margin-bottom:38vh}
+/* bar a bit higher, thumbnails and fitted image bigger */
+.fp-bar{padding-bottom:clamp(28px,4.5vh,44px)}
+.fp-thumbs img{width:clamp(110px,12vw,190px);border-radius:10px}
+.fp-thumbs{gap:12px}
+.fp:not(.fp-cupra) .fp-bg{top:clamp(260px,34vh,340px);bottom:clamp(120px,16vh,160px)}
+.fp-eae .fp-bg .bg-fit{max-width:min(86vw,1200px)}
+/* moona button in the project's lilac */
+.fp-moona .fp-go{background:#6B5BFF;color:#fff}
+@media (max-width:700px){.fp:not(:last-child){margin-bottom:25vh}}
+.fp.fp-oka .n-fp.n-fp{left:auto;right:7vw;top:44%;bottom:auto;transform:rotate(-7deg)}
+.fp.fp-moona .n-fp.n-fp{left:max(4vw,16px);right:auto;top:52%;bottom:auto;transform:rotate(3deg)}
+.fp.fp-eae .n-fp.n-fp{left:auto;right:5vw;top:62%;bottom:auto;transform:rotate(-3deg)}
+@media (max-width:700px){.fp .n-fp.n-fp{display:none}}
+.fp.fp-eae .n-fp.n-fp{right:auto;left:max(4vw,16px);top:70%;transform:rotate(-4deg)}

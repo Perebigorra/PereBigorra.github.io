@@ -48,7 +48,7 @@
     const dw = img.naturalWidth * s, dh = img.naturalHeight * s;
     const x = (W - dw) / 2 + SX * dw, y = (H - dh) / 2 + SY * dh;
     note.style.left = Math.round(x + 6) + 'px';
-    note.style.top = Math.round(y - note.offsetHeight / 2 + 10) + 'px';
+    note.style.top = Math.round(y - note.offsetHeight + 6) + 'px';
   };
   if (img) { if (img.complete) place(); else img.addEventListener('load', place); }
   window.addEventListener('resize', place);
