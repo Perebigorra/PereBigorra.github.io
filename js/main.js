@@ -7,12 +7,6 @@ const L = (() => {
   return t[document.documentElement.lang] || t.en;
 })();
 {
-  // live Barcelona clock in the hero display
-  const fmt = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' });
-  const clocks = [document.getElementById('clock'), document.getElementById('clock-small'), document.getElementById('mini-clock')].filter(Boolean);
-  const tick = () => { const t = fmt.format(new Date()); clocks.forEach(c => { c.textContent = t; }); };
-  if (clocks.length) { tick(); setInterval(tick, 15000); }
-
   // year in footer
   const y = document.getElementById('year');
   if (y) y.textContent = String(new Date().getFullYear());
@@ -53,60 +47,6 @@ const L = (() => {
       btn.style.cursor = 'default';
     }, { once: true });
   });
-}
-{
-  // projects: reveal on enter, and swap the sticky text to match the image in view
-  const panels = [...document.querySelectorAll('.sc-proj')];
-  const items = [...document.querySelectorAll('.sc-item')];
-  const reveals = [...document.querySelectorAll('.reveal')];
-  if ('IntersectionObserver' in window) {
-    const revealObserver = new IntersectionObserver(es => es.forEach(e => {
-      if (e.isIntersecting) { e.target.classList.add('in'); revealObserver.unobserve(e.target); }
-    }), { threshold: 0.15 });
-    reveals.forEach(r => revealObserver.observe(r));
-    let cur = 0;
-    if (panels[0]) panels[0].classList.add('active');
-    const setActive = i => {
-      if (i === cur || !items[i]) return;
-      const fwd = i > cur;
-      items[cur].classList.remove('on');
-      items[cur].classList.toggle('up', fwd);
-      items[i].classList.remove('up');
-      if (!fwd) { items[i].classList.add('up'); void items[i].offsetWidth; items[i].classList.remove('up'); }
-      items[i].classList.add('on');
-      panels.forEach((p, k) => p.classList.toggle('active', k === i));
-      cur = i;
-    };
-    const stageObserver = new IntersectionObserver(es => es.forEach(e => {
-      if (e.isIntersecting) setActive(Number(e.target.dataset.i));
-    }), { rootMargin: '-45% 0px -45% 0px' });
-    panels.forEach(p => stageObserver.observe(p));
-  } else {
-    reveals.forEach(r => r.classList.add('in'));
-  }
-}
-
-{
-  // orange spotlight inside the headline letters, following the pointer
-  const h = document.querySelector('.spot');
-  if (h && window.matchMedia('(hover: hover)').matches) {
-    const words = [...h.querySelectorAll('.w')];
-    let raf = 0, px = 0, py = 0;
-    const paint = () => {
-      raf = 0;
-      words.forEach(w => {
-        const r = w.getBoundingClientRect();
-        w.style.setProperty('--x', (px - r.left) + 'px');
-        w.style.setProperty('--y', (py - r.top) + 'px');
-      });
-    };
-    h.addEventListener('pointermove', e => {
-      px = e.clientX; py = e.clientY;
-      h.classList.add('lit');
-      if (!raf) raf = requestAnimationFrame(paint);
-    });
-    h.addEventListener('pointerleave', () => h.classList.remove('lit'));
-  }
 }
 {
   // case pages: click an image to see it large, Esc or click to close
