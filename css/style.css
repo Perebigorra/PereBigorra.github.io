@@ -335,24 +335,11 @@ img.shot{width:100%;height:auto;border-radius:12px;background:#111}
 .anim-fade{opacity:0;animation:fadeUp .7s ease forwards;animation-delay:var(--d,0s)}
 @keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 .hero h1{max-width:13ch}
-.sc-item{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:0;opacity:0;transform:translateY(32px);transition:opacity .45s ease,transform .6s cubic-bezier(.2,.7,.2,1);pointer-events:none}
-.sc-item.on{opacity:1;transform:none;pointer-events:auto}
-.sc-item.up{transform:translateY(-32px)}
-.reveal{opacity:0;transform:translateY(40px) scale(.98);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
-.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.anim-title .w,.anim-fade{opacity:1;transform:none;filter:none}.reveal{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.anim-title .w,.anim-fade{opacity:1;transform:none;filter:none}}
 
 /* ---------- v7: spotlight headline, strip above contact, dimmed showcase ---------- */
 @property --r{syntax:'<length>';inherits:true;initial-value:0px}
-@supports ((-webkit-background-clip:text) or (background-clip:text)){
-  .spot .w{color:transparent;background-image:radial-gradient(circle var(--r) at var(--x,-999px) var(--y,-999px),#FF6A2B 0%,#FF8A3D 35%,rgba(255,106,43,0) 100%),linear-gradient(var(--ink),var(--ink));-webkit-background-clip:text;background-clip:text;transition:--r .35s ease}
-  .spot.lit{--r:180px}
-}
 .strip-band .strip{margin-top:0;margin-bottom:clamp(32px,4vw,48px)}
-@media (min-width:901px){
-  .sc-proj{opacity:.28;transition:opacity .6s ease}
-  .sc-proj.active{opacity:1}
-}
 
 /* ---------- ESDi mini section ---------- */
 .esdi-mini .head p a{color:var(--accent);font-weight:700}
@@ -375,10 +362,6 @@ img.shot{width:100%;height:auto;border-radius:12px;background:#111}
 .back-fixed{position:fixed;z-index:21;top:14px;left:16px;display:inline-flex;align-items:center;min-height:52px;padding:0 18px;border-radius:999px;background:color-mix(in srgb,#fff 82%,transparent);backdrop-filter:blur(14px);border:1px solid rgba(0,0,0,.06);box-shadow:0 8px 30px -12px rgba(20,20,30,.25);font-weight:700;font-size:15px;text-decoration:none;color:var(--ink)}
 .back-fixed:hover{background:#fff}
 @media (max-width:760px){.back-fixed{top:auto;bottom:16px;min-height:46px}}
-/* landing scroll cue */
-.scroll-cue{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 6px;font-weight:600;font-size:15px;color:var(--muted);text-decoration:none}
-.scroll-cue:hover{color:var(--ink)}
-.scroll-cue .arrow{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;border:1.5px solid currentColor;animation:nudge 1.8s ease-in-out infinite}
 @keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
 /* ESDi mini: descriptions + recognitions */
 .esdi-item figcaption p{font-size:14px;color:var(--muted);line-height:1.45;margin-top:4px}

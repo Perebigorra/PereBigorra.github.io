@@ -1,8 +1,8 @@
 const L = (() => {
   const t = {
-    en: { light: 'Switch to light mode', dark: 'Switch to dark mode', img: 'Enlarged image', close: 'Close' },
-    ca: { light: 'Canvia al mode clar', dark: 'Canvia al mode fosc', img: 'Imatge ampliada', close: 'Tanca' },
-    es: { light: 'Cambiar a modo claro', dark: 'Cambiar a modo oscuro', img: 'Imagen ampliada', close: 'Cerrar' }
+    en: { img: 'Enlarged image', close: 'Close' },
+    ca: { img: 'Imatge ampliada', close: 'Tanca' },
+    es: { img: 'Imagen ampliada', close: 'Cerrar' }
   };
   return t[document.documentElement.lang] || t.en;
 })();
@@ -83,17 +83,6 @@ const L = (() => {
   }
 }
 {
-  // dark / light theme toggle (dark by default)
-  const root = document.documentElement;
-  const btn = document.querySelector('.theme-toggle');
-  const label = () => { if (btn) btn.setAttribute('aria-label', root.getAttribute('data-theme') === 'dark' ? L.light : L.dark); };
-  label();
-  if (btn) btn.addEventListener('click', () => {
-    const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-    root.setAttribute('data-theme', next);
-    try { localStorage.setItem('pb-theme', next); } catch (e) {}
-    label();
-  });
   // close the language menu when clicking elsewhere
   document.addEventListener('click', e => {
     document.querySelectorAll('details.lang[open]').forEach(d => { if (!d.contains(e.target)) d.removeAttribute('open'); });
