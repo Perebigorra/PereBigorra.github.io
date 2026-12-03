@@ -10,6 +10,9 @@ def used(c):
 def prune_block(css):
     out, i, n = [], 0, len(css)
     while i < n:
+        while i < n and css[i].isspace():
+            out.append(css[i]); i += 1
+        if i >= n: break
         if css.startswith('/*', i):
             j = css.index('*/', i) + 2; out.append(css[i:j]); i = j; continue
         j = css.find('{', i)
