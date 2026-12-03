@@ -53,17 +53,3 @@
   if (img) { if (img.complete) place(); else img.addEventListener('load', place); }
   window.addEventListener('resize', place);
 }
-{
-  // headline carousel: cycles through the project thumbnails
-  const imgs = [...document.querySelectorAll('.hx-thumb img')];
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (imgs.length > 1 && !reduce) {
-    let i = 0;
-    setInterval(() => {
-      if (document.hidden) return;
-      imgs[i].classList.remove('on');
-      i = (i + 1) % imgs.length;
-      imgs[i].classList.add('on');
-    }, 1800);
-  }
-}
