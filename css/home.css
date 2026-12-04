@@ -161,7 +161,7 @@
   -webkit-backdrop-filter:blur(0);backdrop-filter:blur(0)}
 .hx-shade::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);-webkit-mask:linear-gradient(180deg,transparent,#000 70%);mask:linear-gradient(180deg,transparent,#000 70%)}
 .hx-box{align-self:center;justify-self:center;width:min(100% - 32px,860px);padding-top:clamp(96px,12vh,140px)}
-.hx-chip{display:inline-flex;align-items:center;min-height:32px;padding:0 14px;border-radius:999px;font-size:14px;font-weight:600;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+
 .hx h1{font-size:clamp(46px,8.2vw,118px);line-height:.98;letter-spacing:-0.055em;max-width:none;margin:22px 0 0;color:#fff}
 .hx .loc{margin:22px 0 0;text-align:right;font-size:15px;font-weight:500;color:rgba(255,255,255,.62)}
 .hx-foot{display:grid;grid-template-columns:1fr minmax(0,34em) 1fr;align-items:end;gap:24px;padding:0 max(4vw,16px) clamp(24px,4vh,40px)}
@@ -199,7 +199,7 @@
 .hx-shade{background:radial-gradient(ellipse 60% 50% at 50% 50%,rgba(0,0,0,.5),rgba(0,0,0,.12) 70%,rgba(0,0,0,0)),linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.6) 62%,rgba(0,0,0,.92) 86%,#000 100%)}
 .fp-cupra{background:#000}
 /* v10 · plain role label, centred contact bar */
-.hx-chip{min-height:0;padding:0;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;font-size:15px;color:rgba(255,255,255,.85)}
+
 .contact-bar{justify-content:center}
 .contact-bar .actions{align-items:center;justify-content:center}
 .contact-bar .n-ct{margin-left:14px;vertical-align:baseline;font-size:clamp(22px,2vw,28px)}
