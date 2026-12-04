@@ -244,3 +244,4 @@ img.shot.rv.in{transform:none}
 .grid.apps figure{align-content:start}
 .part span{color:var(--signal);-webkit-text-stroke:0}
 .part.p-research span{color:var(--signal)}
+.method span{display:block;-webkit-line-clamp:unset;overflow:visible;font-size:14px}
