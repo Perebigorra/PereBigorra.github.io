@@ -79,7 +79,7 @@
     if (innerWidth <= 700) return;
     const svg = note.querySelector('svg');
     const dx = b.getBoundingClientRect().left - svg.getBoundingClientRect().left;
-    note.style.setProperty('--nx', (150 + dx) + 'px');
+    note.style.setProperty('--nx', (150 + dx + 60) + 'px');
   };
   addEventListener('resize', place);
   (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => setTimeout(place, 50));
