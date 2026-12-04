@@ -242,3 +242,10 @@
 .hx .sub{max-width:40em}
 .hx-foot{grid-template-columns:minmax(0,44em)}
 @media (max-width:760px){.hx h1 br{display:none}}
+/* v18 · headline as a perfect block (justified lines) */
+.hx h1.hx-sq{display:grid;width:max-content;max-width:100%}
+.hx h1.hx-sq .ln{display:flex;justify-content:space-between;gap:.28em;white-space:nowrap}
+@media (max-width:760px){.hx h1.hx-sq{display:block;width:auto}.hx h1.hx-sq .ln{display:inline;white-space:normal}.hx h1.hx-sq .ln span::after{content:" "}}
+/* hero note follows the figure */
+.n-hero{transform:translateX(var(--nx,150px)) rotate(-4deg)}
+@media (max-width:700px){.n-hero{transform:rotate(-4deg)}}

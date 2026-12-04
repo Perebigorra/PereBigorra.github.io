@@ -53,3 +53,34 @@
   if (img) { if (img.complete) place(); else img.addEventListener('load', place); }
   window.addEventListener('resize', place);
 }
+{
+  // headline as a justified block: each line spreads its words to the full width
+  const h = document.querySelector('.hx-sq');
+  if (h) {
+    const lns = [...h.querySelectorAll('.ln')];
+    lns.forEach(ln => { ln.innerHTML = ln.textContent.trim().split(/\s+/).map(w => '<span>' + w + '</span>').join(''); });
+    // shorter lines get slightly larger type so the gaps stay small
+    const fit = () => {
+      lns.forEach(ln => { ln.style.fontSize = ''; });
+      if (innerWidth <= 760) return;
+      const nat = lns.map(ln => [...ln.children].reduce((a, c) => a + c.getBoundingClientRect().width, 0) + (ln.children.length - 1) * parseFloat(getComputedStyle(h).fontSize) * 0.28);
+      const W = Math.max(...nat);
+      lns.forEach((ln, i) => { ln.style.fontSize = Math.min(W / nat[i], 1.25) + 'em'; });
+    };
+    addEventListener('resize', fit);
+    (document.fonts ? document.fonts.ready : Promise.resolve()).then(fit);
+    fit();
+  }
+  // hero note: the arrow starts under the highlighted figure
+  const sub = document.querySelector('.hx .sub'), b = sub && sub.querySelector('b'), note = sub && sub.querySelector('.n-hero');
+  const place = () => {
+    if (!note || !b) return;
+    note.style.removeProperty('--nx');
+    if (innerWidth <= 700) return;
+    const svg = note.querySelector('svg');
+    const dx = b.getBoundingClientRect().left - svg.getBoundingClientRect().left;
+    note.style.setProperty('--nx', (150 + dx) + 'px');
+  };
+  addEventListener('resize', place);
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => setTimeout(place, 50));
+}

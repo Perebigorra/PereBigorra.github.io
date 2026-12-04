@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://perebigorra.github.io/sitemap.xml
