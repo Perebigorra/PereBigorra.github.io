@@ -51,7 +51,7 @@ const L = (() => {
 {
   // case pages: click an image to see it large, Esc or click to close
   if (document.body.classList.contains('case')) {
-    const imgs = [...document.querySelectorAll('img.shot, .hero-img, .polaroids img, .tall img')];
+    const imgs = [...document.querySelectorAll('img.shot, .polaroids img, .tall img')];
     if (imgs.length) {
       const lb = document.createElement('div');
       lb.className = 'lb';

@@ -49,7 +49,8 @@ def alternates(p):
 def common(html, lang, p):
     """Selector + hreflang alternates, applied to every language version."""
     html = re.sub(r'<!--lang-->.*?<!--/lang-->', selector(lang, p), html, flags=re.S)
-    html = re.sub(r'<!--alt-->.*?<!--/alt-->', alternates(p), html, flags=re.S)
+    alt = alternates(p).replace('<!--/alt-->', f'<link rel="canonical" href="{page_url(lang, p)}"><!--/alt-->')
+    html = re.sub(r'<!--alt-->.*?<!--/alt-->', alt, html, flags=re.S)
     return html
 
 
