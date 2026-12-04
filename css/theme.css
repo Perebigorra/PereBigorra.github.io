@@ -11,6 +11,6 @@
 .lang-menu a:hover{background:rgba(127,127,127,.12)}
 .lang-menu a[aria-current]{font-weight:700}
 .lang-menu a span{color:var(--muted);font-size:12px}
-@media (max-width:420px){.nav-in .brand{font-size:0;gap:0;padding-right:4px}.nav-in .brand .mark{font-size:10px}}
+@media (max-width:420px){.nav-in .brand{display:none}}
 /* lang menu sits at the right end of the nav now */
 .nav-in .cta{margin-right:2px}
