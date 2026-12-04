@@ -242,3 +242,4 @@ img.shot.rv.in{transform:none}
 .kd .impact{font-size:14.5px;padding-top:10px;margin-top:2px}
 @media (max-width:900px){.kds{grid-template-columns:minmax(0,1fr)}}
 .grid.apps figure{align-content:start}
+.part span{color:var(--signal);-webkit-text-stroke:0}
