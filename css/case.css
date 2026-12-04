@@ -243,3 +243,4 @@ img.shot.rv.in{transform:none}
 @media (max-width:900px){.kds{grid-template-columns:minmax(0,1fr)}}
 .grid.apps figure{align-content:start}
 .part span{color:var(--signal);-webkit-text-stroke:0}
+.part.p-research span{color:var(--signal)}
