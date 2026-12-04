@@ -225,3 +225,19 @@ img.shot.rv.in{transform:none}
 .priv img{width:100%;height:auto;border-radius:12px;display:block}
 .priv figcaption{font-size:14px;color:var(--muted);margin-top:6px}
 @media (max-width:760px){.imps{grid-template-columns:minmax(0,1fr)}}
+/* v15 · flow arrows visible between narrower boxes */
+.flow{gap:30px}
+.flow li:not(:last-child)::after{right:-24px;width:18px;z-index:1}
+@media (max-width:760px){.flow{gap:12px}}
+/* generation 4 confidential note */
+.gtxt .conf{margin:10px 0 0;font-weight:600;color:var(--muted)}
+/* app captions with a short description */
+.grid.apps figcaption{font-size:15px;line-height:1.45;color:var(--muted)}
+.grid.apps figcaption b{color:var(--ink)}
+/* three compact decision cards in one row */
+.kds{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.kd{padding:20px;gap:8px}
+.kd h3{font-size:clamp(17px,1.35vw,20px)}
+.kd-row{font-size:14.5px}
+.kd .impact{font-size:14.5px;padding-top:10px;margin-top:2px}
+@media (max-width:900px){.kds{grid-template-columns:minmax(0,1fr)}}
