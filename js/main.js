@@ -92,3 +92,40 @@ const L = (() => {
     document.querySelectorAll('details.lang[open]').forEach(d => { if (!d.contains(e.target)) d.removeAttribute('open'); });
   });
 }
+
+{
+  // nav: a pill follows the section being viewed (name on the hero, Work on projects, Contact at the end)
+  const nav = document.querySelector('.nav-in');
+  const pill = nav && nav.querySelector('.nav-pill');
+  if (nav && pill) {
+    const links = [...nav.querySelectorAll('a.brand, a.l')];
+    const byHash = h => links.find(a => (a.getAttribute('href') || '').endsWith(h));
+    const brand = nav.querySelector('a.brand'), work = byHash('#work'), contact = byHash('#contact');
+    const isHome = !!document.getElementById('work');
+    let current = null;
+    const move = el => {
+      if (!el) return;
+      if (el !== current) {
+        links.forEach(a => { a.classList.toggle('on', a === el); a.toggleAttribute('aria-current', a === el && isHome); });
+        current = el;
+      }
+      pill.style.width = el.offsetWidth + 'px';
+      pill.style.transform = 'translateX(' + el.offsetLeft + 'px)';
+      pill.classList.add('ready');
+    };
+    const pick = () => {
+      if (!isHome) return work;
+      const mid = innerHeight * 0.45;
+      const c = document.getElementById('contact');
+      if (c && c.getBoundingClientRect().top < innerHeight * 0.85) return contact;
+      if (document.getElementById('work').getBoundingClientRect().top < mid) return work;
+      return brand;
+    };
+    let ticking = false;
+    const update = () => { ticking = false; move(pick()); };
+    addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    addEventListener('resize', update);
+    (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(update);
+    update();
+  }
+}

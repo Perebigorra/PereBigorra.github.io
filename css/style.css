@@ -37,8 +37,6 @@ p{margin:0}
 .mark{width:30px;height:20px;border-radius:6px;background:var(--screen);display:grid;place-items:center;color:#fff;font-size:10px;font-weight:700;letter-spacing:.02em;}
 .nav-in a.l{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px}
 .nav-in a.l:hover{background:rgba(0,0,0,.05)}
-.nav-in .cta{background:var(--ink);color:#fff}
-.nav-in .cta:hover{background:#000}
 
 /* ---------- hero ---------- */
 .hero{text-align:center;padding-top:clamp(64px,10vw,140px);padding-bottom:clamp(40px,6vw,72px)}
@@ -171,8 +169,7 @@ figcaption{font-size:13px;color:var(--muted)}
 .platforms li.now dt{color:var(--screen-muted)}
 .platforms li.now .ph{background:rgba(255,255,255,.06)}
 @media (max-width:860px){.platforms{grid-template-columns:minmax(0,1fr)}}
-.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
-@media (max-width:860px){.g4{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+
 .inits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .ini{display:flex;flex-direction:column;gap:12px;background:var(--paper);border-radius:var(--r-l);padding:clamp(20px,2.4vw,28px)}
 .ini .kicker{margin:0}
@@ -411,3 +408,12 @@ img.shot{width:100%;height:auto;border-radius:12px;background:#111}
 .lb.lb-tall .lb-cap{position:static;transform:none;margin:14px auto 0}
 .lb button{position:fixed;z-index:1}
 .lb{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(10,11,14,.92)}
+/* nav: sliding highlight */
+.nav-in{position:relative}
+.nav-in .nav-pill{position:absolute;left:0;top:6px;bottom:6px;width:0;border-radius:999px;background:var(--ink);opacity:0;transition:transform .45s cubic-bezier(.2,.7,.2,1),width .45s cubic-bezier(.2,.7,.2,1),opacity .2s;z-index:0;pointer-events:none}
+.nav-in .nav-pill.ready{opacity:1}
+.nav-in a.brand,.nav-in a.l,.nav-in .lang{position:relative;z-index:1}
+.nav-in a.brand{padding:0 14px !important;border-radius:999px;transition:color .3s}
+.nav-in a.l{transition:color .3s}
+.nav-in a.on,.nav-in a.on:hover{color:#fff;background:none}
+@media (prefers-reduced-motion:reduce){.nav-in .nav-pill{transition:none}}

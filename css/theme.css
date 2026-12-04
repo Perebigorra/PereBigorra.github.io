@@ -12,5 +12,3 @@
 .lang-menu a[aria-current]{font-weight:700}
 .lang-menu a span{color:var(--muted);font-size:12px}
 @media (max-width:420px){.nav-in .brand{display:none}}
-/* lang menu sits at the right end of the nav now */
-.nav-in .cta{margin-right:2px}
