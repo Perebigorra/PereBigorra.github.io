@@ -245,3 +245,9 @@ img.shot.rv.in{transform:none}
 .part span{color:var(--signal);-webkit-text-stroke:0}
 .part.p-research span{color:var(--signal)}
 .method span{display:block;-webkit-line-clamp:unset;overflow:visible;font-size:14px}
+/* v16 · Okasional screens shown larger so detail is readable */
+.p-oka .dec{grid-template-columns:minmax(0,.62fr) minmax(0,1.6fr)}
+.p-oka .dec .tall{aspect-ratio:3/4}
+.p-oka .dec .tall.single{aspect-ratio:4/5}
+.grid.oka-out{grid-template-columns:minmax(0,1fr);gap:20px}
+@media (max-width:860px){.p-oka .dec{grid-template-columns:minmax(0,1fr)}}
