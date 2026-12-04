@@ -66,6 +66,10 @@ const L = (() => {
       const open = img => {
         last = img;
         big.src = img.currentSrc || img.src;
+        // tall screens (full pages): show them wide and let the overlay scroll
+        const tall = img.naturalHeight / img.naturalWidth > 1.25;
+        lb.classList.toggle('lb-tall', tall);
+        lb.scrollTop = 0;
         big.alt = img.alt || '';
         cap.textContent = img.alt || '';
         lb.classList.add('open');
@@ -77,7 +81,7 @@ const L = (() => {
         img.addEventListener('click', () => open(img));
         img.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(img); } });
       });
-      lb.addEventListener('click', e => { if (e.target !== cap) close(); });
+      lb.addEventListener('click', e => { if (e.target === cap) return; if (e.target === big && lb.classList.contains('lb-tall')) return; close(); });
       document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.classList.contains('open')) close(); });
     }
   }

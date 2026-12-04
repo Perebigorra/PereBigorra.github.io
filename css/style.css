@@ -403,3 +403,11 @@ img.shot{width:100%;height:auto;border-radius:12px;background:#111}
 .esdi-head{grid-template-columns:minmax(0,1fr)}
 .esdi-head p{max-width:42em}
 .esdi-mini{padding-bottom:clamp(32px,4vw,48px)}
+/* lightbox: whole image always visible; tall pages scroll */
+.lb{overflow:auto;overscroll-behavior:contain}
+.lb img{max-width:min(100%,1600px);max-height:calc(100vh - 2*clamp(12px,4vw,48px) - 32px);object-fit:contain}
+.lb.lb-tall{place-items:start center}
+.lb.lb-tall img{max-height:none;width:min(100%,1100px);cursor:default}
+.lb.lb-tall .lb-cap{position:static;transform:none;margin:14px auto 0}
+.lb button{position:fixed;z-index:1}
+.lb{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(10,11,14,.92)}
