@@ -661,5 +661,15 @@
  "Examples of market adaptations": "Ejemplos de adaptaciones de mercado",
  "Key decisions I made": "Decisiones clave que he tomado",
  "Some examples of decisions I led that directly improved the final product.": "Algunos ejemplos de decisiones que he liderado y que han mejorado directamente el producto final.",
- "The impact I've had on the project": "El impacto que he tenido en el proyecto"
+ "The impact I've had on the project": "El impacto que he tenido en el proyecto",
+ "I designed the Homescreen!": "¡He diseñado la Homescreen!",
+ "Here, the HMI is the car's central display: the screen, its apps and how they respond to the driver. It brings navigation, media, phone, climate and vehicle settings together in one place.": "Aquí, el HMI es la pantalla central del coche: la pantalla, sus apps y cómo responden al conductor. Reúne navegación, multimedia, teléfono, climatización y ajustes del vehículo en un solo sitio.",
+ "I conceptualise and design every screen of the SEAT and CUPRA brand app: Homescreen, SystemUI, Menu Grid and Coachmarks. The workflow starts with my designs and cascades to the other teams. Product accountability sits with the Product Owner.": "Conceptualizo y diseño todas las pantallas de la app de marca de SEAT y CUPRA: Homescreen, SystemUI, Menu Grid y Coachmarks. El flujo de trabajo empieza con mis diseños y baja en cascada al resto de equipos. La responsabilidad del producto es del Product Owner.",
+ "The apps I'm currently responsible for": "Las apps de las que soy responsable actualmente",
+ "Media, phone and navigation, with the map as the main stage (Android project).": "Multimedia, teléfono y navegación, con el mapa como protagonista (proyecto Android).",
+ "Electric vehicle data and media, a different set of widgets for a different driver (Android project).": "Datos del vehículo eléctrico y multimedia: otro conjunto de widgets para otro conductor (proyecto Android).",
+ "The parts of the system where SEAT and CUPRA define their own behaviour and stand apart from other brands (Android project).": "Las partes del sistema donde SEAT y CUPRA definen su propio comportamiento y se diferencian de las otras marcas (proyecto Android).",
+ "Every function and app in a grid of tiles, from navigation and audio to climate and data, all from the central display (Android project).": "Todas las funciones y apps en una cuadrícula de tiles, de la navegación y el audio a la climatización y los datos, todo desde la pantalla central (proyecto Android).",
+ "The screen shown while the infotainment is off: clock and date, one press away from switching on (Android project).": "La pantalla que se muestra con el infoentretenimiento apagado: reloj y fecha, a un toque de encenderlo (proyecto Android).",
+ "An interactive tutorial that teaches CUPRA's HMI interactions and reveals hidden features (Android project).": "Un tutorial interactivo que enseña las interacciones del HMI de CUPRA y descubre funciones ocultas (proyecto Android)."
 }
