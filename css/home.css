@@ -235,3 +235,5 @@
 @media (max-width:760px){.hx-ring{-webkit-mask:radial-gradient(circle at 50% 55%,transparent 38vmax,#000 60vmax);mask:radial-gradient(circle at 50% 55%,transparent 38vmax,#000 60vmax)}}
 .hx-ring{-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);-webkit-mask:radial-gradient(circle at 50% 58%,transparent 24vmax,#000 44vmax);mask:radial-gradient(circle at 50% 58%,transparent 24vmax,#000 44vmax)}
 @media (max-width:760px){.hx-ring{-webkit-mask:radial-gradient(circle at 50% 55%,transparent 30vmax,#000 52vmax);mask:radial-gradient(circle at 50% 55%,transparent 30vmax,#000 52vmax)}}
+.fp.fp-moona{margin-bottom:38vh}
+@media (max-width:700px){.fp.fp-moona{margin-bottom:25vh}}
